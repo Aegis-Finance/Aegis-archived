@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="786pt" height="842pt"
+ viewBox="0.00 0.00 786.00 842.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 823.8)">
+<title>ContractsSurface</title>
+<polygon fill="white" stroke="none" points="-18,18 -18,-823.8 767.59,-823.8 767.59,18 -18,18"/>
+<text xml:space="preserve" text-anchor="middle" x="374.8" y="-789.2" font-family="Helvetica,sans-Serif" font-size="14.00">Aegis Solidity surface · contracts/ tree (production + libraries)</text>
+<g id="clust1" class="cluster">
+<title>cluster_gov</title>
+<polygon fill="#fdf2f8" stroke="#fce7f3" points="286.5,-571 286.5,-684 442.05,-684 442.05,-571 286.5,-571"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-667.4" font-family="Helvetica,sans-Serif" font-size="14.00">governance/</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_privacy</title>
+<polygon fill="#ecfdf5" stroke="#d1fae5" points="305.75,-482 305.75,-563 422.8,-563 422.8,-482 305.75,-482"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-546.4" font-family="Helvetica,sans-Serif" font-size="14.00">privacy/</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_tokendist</title>
+<polygon fill="#fffbeb" stroke="#fef3c7" points="256.73,-361 256.73,-474 471.81,-474 471.81,-361 256.73,-361"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-457.4" font-family="Helvetica,sans-Serif" font-size="14.00">tokendistribution/</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_crowd</title>
+<polygon fill="#ecfeff" stroke="#cffafe" points="267.98,-276 267.98,-353 460.57,-353 460.57,-276 267.98,-276"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-336.4" font-family="Helvetica,sans-Serif" font-size="14.00">crowdfunding/</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_dex</title>
+<polygon fill="#ecfeff" stroke="#e0f7fa" points="32.78,-8 32.78,-100 170.31,-100 170.31,-8 32.78,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-83.4" font-family="Helvetica,sans-Serif" font-size="14.00">dex/</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_defi</title>
+<polygon fill="#f0fdf4" stroke="#dcfce7" points="288.25,-101 288.25,-268 440.29,-268 440.29,-101 288.25,-101"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-251.4" font-family="Helvetica,sans-Serif" font-size="14.00">Root DeFi / analytics</text>
+</g>
+<g id="clust7" class="cluster">
+<title>cluster_treasury</title>
+<polygon fill="#fefce8" stroke="#fef9c3" points="25.77,-108 25.77,-200 178.33,-200 178.33,-108 25.77,-108"/>
+<text xml:space="preserve" text-anchor="middle" x="102.05" y="-183.4" font-family="Helvetica,sans-Serif" font-size="14.00">treasury/ + incentives/</text>
+</g>
+<g id="clust8" class="cluster">
+<title>cluster_liq</title>
+<polygon fill="#fff7ed" stroke="#ffedd5" points="517.49,-133 517.49,-236 741.59,-236 741.59,-133 517.49,-133"/>
+<text xml:space="preserve" text-anchor="middle" x="629.54" y="-219.4" font-family="Helvetica,sans-Serif" font-size="14.00">liquidity/ + oracles/</text>
+</g>
+<g id="clust9" class="cluster">
+<title>cluster_wrappers</title>
+<polygon fill="#faf5ff" stroke="#f5f3ff" points="294.5,-692 294.5,-773 434.05,-773 434.05,-692 294.5,-692"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-756.4" font-family="Helvetica,sans-Serif" font-size="14.00">wrappers/</text>
+</g>
+<g id="clust10" class="cluster">
+<title>cluster_timelock</title>
+<polygon fill="#f8fafc" stroke="#f1f5f9" points="564.77,-589 564.77,-666 694.31,-666 694.31,-589 564.77,-589"/>
+<text xml:space="preserve" text-anchor="middle" x="629.54" y="-649.4" font-family="Helvetica,sans-Serif" font-size="14.00">timelock/</text>
+</g>
+<g id="clust11" class="cluster">
+<title>cluster_feem</title>
+<polygon fill="#fffbeb" stroke="#fff7ed" points="8,-208 8,-285 195.09,-285 195.09,-208 8,-208"/>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-268.4" font-family="Helvetica,sans-Serif" font-size="14.00">feem/</text>
+</g>
+<g id="node1" class="node">
+<title>Kernel</title>
+<path fill="#e0f2fe" stroke="black" d="M150.57,-504.2C150.57,-504.2 52.52,-504.2 52.52,-504.2 46.52,-504.2 40.52,-498.2 40.52,-492.2 40.52,-492.2 40.52,-421.8 40.52,-421.8 40.52,-415.8 46.52,-409.8 52.52,-409.8 52.52,-409.8 150.57,-409.8 150.57,-409.8 156.57,-409.8 162.57,-415.8 162.57,-421.8 162.57,-421.8 162.57,-492.2 162.57,-492.2 162.57,-498.2 156.57,-504.2 150.57,-504.2"/>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-492.1" font-family="Helvetica,sans-Serif" font-size="9.00">Core</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-481.3" font-family="Helvetica,sans-Serif" font-size="9.00">────────</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-470.5" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateTokenContract</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-459.7" font-family="Helvetica,sans-Serif" font-size="9.00">VerifierFactory</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-448.9" font-family="Helvetica,sans-Serif" font-size="9.00">Groth16Verifier</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-438.1" font-family="Helvetica,sans-Serif" font-size="9.00">CeremonyVerifier</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-427.3" font-family="Helvetica,sans-Serif" font-size="9.00">RecursiveProofAggregator</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-416.5" font-family="Helvetica,sans-Serif" font-size="9.00">TokenAllocation</text>
+</g>
+<g id="node2" class="node">
+<title>Gov</title>
+<path fill="#fbcfe8" stroke="black" d="M422.05,-651.4C422.05,-651.4 306.5,-651.4 306.5,-651.4 300.5,-651.4 294.5,-645.4 294.5,-639.4 294.5,-639.4 294.5,-590.6 294.5,-590.6 294.5,-584.6 300.5,-578.6 306.5,-578.6 306.5,-578.6 422.05,-578.6 422.05,-578.6 428.05,-578.6 434.05,-584.6 434.05,-590.6 434.05,-590.6 434.05,-639.4 434.05,-639.4 434.05,-645.4 428.05,-651.4 422.05,-651.4"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-639.3" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceCore</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-628.5" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceDelegation</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-617.7" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceTreasury</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-606.9" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceProofValidator</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-596.1" font-family="Helvetica,sans-Serif" font-size="9.00">EmergencyKeyRotation</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-585.3" font-family="Helvetica,sans-Serif" font-size="9.00">EnumerableTimelockController</text>
+</g>
+<g id="edge1" class="edge">
+<title>Kernel&#45;&gt;Gov</title>
+<path fill="none" stroke="#64748b" d="M162.97,-504.3C190.7,-524.89 224.51,-548.49 256.73,-567 265.38,-571.97 274.65,-576.81 283.97,-581.37"/>
+<polygon fill="#64748b" stroke="#64748b" points="282.18,-584.4 292.71,-585.56 285.2,-578.08 282.18,-584.4"/>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-569.69" font-family="Helvetica,sans-Serif" font-size="7.00">governance</text>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-561.29" font-family="Helvetica,sans-Serif" font-size="7.00">facade</text>
+</g>
+<g id="node3" class="node">
+<title>Priv</title>
+<path fill="#bbf7d0" stroke="black" d="M402.8,-530.2C402.8,-530.2 325.75,-530.2 325.75,-530.2 319.75,-530.2 313.75,-524.2 313.75,-518.2 313.75,-518.2 313.75,-501.8 313.75,-501.8 313.75,-495.8 319.75,-489.8 325.75,-489.8 325.75,-489.8 402.8,-489.8 402.8,-489.8 408.8,-489.8 414.8,-495.8 414.8,-501.8 414.8,-501.8 414.8,-518.2 414.8,-518.2 414.8,-524.2 408.8,-530.2 402.8,-530.2"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-518.1" font-family="Helvetica,sans-Serif" font-size="9.00">PrivacyEntryRouter</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-507.3" font-family="Helvetica,sans-Serif" font-size="9.00">AegisExecutionRelay</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-496.5" font-family="Helvetica,sans-Serif" font-size="9.00">(gasless allowlist)</text>
+</g>
+<g id="edge2" class="edge">
+<title>Kernel&#45;&gt;Priv</title>
+<path fill="none" stroke="#64748b" d="M163.02,-469.29C204.91,-477.81 260.47,-489.1 302.44,-497.63"/>
+<polygon fill="#64748b" stroke="#64748b" points="301.64,-501.04 312.13,-499.6 303.03,-494.18 301.64,-501.04"/>
+</g>
+<g id="node4" class="node">
+<title>TD</title>
+<path fill="#fde68a" stroke="black" d="M451.81,-441.4C451.81,-441.4 276.73,-441.4 276.73,-441.4 270.73,-441.4 264.73,-435.4 264.73,-429.4 264.73,-429.4 264.73,-380.6 264.73,-380.6 264.73,-374.6 270.73,-368.6 276.73,-368.6 276.73,-368.6 451.81,-368.6 451.81,-368.6 457.81,-368.6 463.81,-374.6 463.81,-380.6 463.81,-380.6 463.81,-429.4 463.81,-429.4 463.81,-435.4 457.81,-441.4 451.81,-441.4"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-429.3" font-family="Helvetica,sans-Serif" font-size="9.00">AutomatedDutchAuction</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-418.5" font-family="Helvetica,sans-Serif" font-size="9.00">TokenDistributionSale</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-407.7" font-family="Helvetica,sans-Serif" font-size="9.00">TimeLockPurchaseLimits</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-396.9" font-family="Helvetica,sans-Serif" font-size="9.00">AutomatedBondingCurve</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-386.1" font-family="Helvetica,sans-Serif" font-size="9.00">AutomatedLiquidityDeployer</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-375.3" font-family="Helvetica,sans-Serif" font-size="9.00">AuctionPriceLib · TokenDistributionVerifierLib</text>
+</g>
+<g id="edge4" class="edge">
+<title>Kernel&#45;&gt;TD</title>
+<path fill="none" stroke="#64748b" d="M163.02,-444.94C189.81,-439.6 222.2,-433.14 253.05,-426.98"/>
+<polygon fill="#64748b" stroke="#64748b" points="253.72,-430.42 262.85,-425.03 252.36,-423.55 253.72,-430.42"/>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-446.16" font-family="Helvetica,sans-Serif" font-size="7.00">TGE +</text>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-437.76" font-family="Helvetica,sans-Serif" font-size="7.00">sale</text>
+</g>
+<g id="node5" class="node">
+<title>CF</title>
+<path fill="#a5f3fc" stroke="black" d="M440.57,-320C440.57,-320 287.98,-320 287.98,-320 281.98,-320 275.98,-314 275.98,-308 275.98,-308 275.98,-296 275.98,-296 275.98,-290 281.98,-284 287.98,-284 287.98,-284 440.57,-284 440.57,-284 446.57,-284 452.57,-290 452.57,-296 452.57,-296 452.57,-308 452.57,-308 452.57,-314 446.57,-320 440.57,-320"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-304.7" font-family="Helvetica,sans-Serif" font-size="9.00">AegisCrowdShield · StagedCapitalVault</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-293.9" font-family="Helvetica,sans-Serif" font-size="9.00">+ verifiers · escrow · reputation</text>
+</g>
+<g id="edge5" class="edge">
+<title>Kernel&#45;&gt;CF</title>
+<path fill="none" stroke="#64748b" d="M162.83,-415.93C190.96,-397.28 225.14,-375.34 256.73,-357 275.48,-346.12 296.6,-334.99 315.07,-325.61"/>
+<polygon fill="#64748b" stroke="#64748b" points="316.6,-328.76 323.96,-321.13 313.45,-322.51 316.6,-328.76"/>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-396.36" font-family="Helvetica,sans-Serif" font-size="7.00">crowdfunding</text>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-387.96" font-family="Helvetica,sans-Serif" font-size="7.00">ZK</text>
+</g>
+<g id="node7" class="node">
+<title>DeFi</title>
+<path fill="#bbf7d0" stroke="black" d="M420.29,-235.4C420.29,-235.4 308.25,-235.4 308.25,-235.4 302.25,-235.4 296.25,-229.4 296.25,-223.4 296.25,-223.4 296.25,-120.6 296.25,-120.6 296.25,-114.6 302.25,-108.6 308.25,-108.6 308.25,-108.6 420.29,-108.6 420.29,-108.6 426.29,-108.6 432.29,-114.6 432.29,-120.6 432.29,-120.6 432.29,-223.4 432.29,-223.4 432.29,-229.4 426.29,-235.4 420.29,-235.4"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-223.3" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateStakingContract</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-212.5" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateYieldFarming</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-201.7" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateAMMContract</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-190.9" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateLendingContract</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-180.1" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateDerivatives</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-169.3" font-family="Helvetica,sans-Serif" font-size="9.00">DecentralizedInsurance</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-158.5" font-family="Helvetica,sans-Serif" font-size="9.00">DecentralizedPrivacyRewards</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-147.7" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateAnalytics</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-136.9" font-family="Helvetica,sans-Serif" font-size="9.00">OnChainPrivacyLeaderboard</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-126.1" font-family="Helvetica,sans-Serif" font-size="9.00">HyperOptimizedAggregator</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-115.3" font-family="Helvetica,sans-Serif" font-size="9.00">CrossChainPrivacyBridge</text>
+</g>
+<g id="edge3" class="edge">
+<title>Kernel&#45;&gt;DeFi</title>
+<path fill="none" stroke="#64748b" d="M139.36,-409.66C169.69,-371.45 214.43,-316.87 256.73,-272 266.51,-261.63 277.12,-251 287.74,-240.71"/>
+<polygon fill="#64748b" stroke="#64748b" points="289.97,-243.43 294.75,-233.98 285.12,-238.38 289.97,-243.43"/>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-336.7" font-family="Helvetica,sans-Serif" font-size="7.00">AGS +</text>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-328.3" font-family="Helvetica,sans-Serif" font-size="7.00">verifyProof</text>
+</g>
+<g id="node10" class="node">
+<title>Wrap</title>
+<path fill="#e9d5ff" stroke="black" d="M414.05,-740.2C414.05,-740.2 314.5,-740.2 314.5,-740.2 308.5,-740.2 302.5,-734.2 302.5,-728.2 302.5,-728.2 302.5,-711.8 302.5,-711.8 302.5,-705.8 308.5,-699.8 314.5,-699.8 314.5,-699.8 414.05,-699.8 414.05,-699.8 420.05,-699.8 426.05,-705.8 426.05,-711.8 426.05,-711.8 426.05,-728.2 426.05,-728.2 426.05,-734.2 420.05,-740.2 414.05,-740.2"/>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-728.1" font-family="Helvetica,sans-Serif" font-size="9.00">SonicGatewayWrapper</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-717.3" font-family="Helvetica,sans-Serif" font-size="9.00">MessagingAdapterAllowlist</text>
+<text xml:space="preserve" text-anchor="middle" x="364.27" y="-706.5" font-family="Helvetica,sans-Serif" font-size="9.00">*VerifierWrapper.sol</text>
+</g>
+<g id="edge6" class="edge">
+<title>Kernel&#45;&gt;Wrap</title>
+<path fill="none" stroke="#64748b" d="M122.24,-504.45C146.38,-556.9 192.19,-640.25 256.73,-688 267,-695.6 279.07,-701.4 291.33,-705.84"/>
+<polygon fill="#64748b" stroke="#64748b" points="290.08,-709.11 300.67,-708.92 292.27,-702.46 290.08,-709.11"/>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-680.9" font-family="Helvetica,sans-Serif" font-size="7.00">interop</text>
+</g>
+<g id="node11" class="node">
+<title>TL</title>
+<path fill="#e2e8f0" stroke="black" d="M674.31,-633C674.31,-633 584.77,-633 584.77,-633 578.77,-633 572.77,-627 572.77,-621 572.77,-621 572.77,-609 572.77,-609 572.77,-603 578.77,-597 584.77,-597 584.77,-597 674.31,-597 674.31,-597 680.31,-597 686.31,-603 686.31,-609 686.31,-609 686.31,-621 686.31,-621 686.31,-627 680.31,-633 674.31,-633"/>
+<text xml:space="preserve" text-anchor="middle" x="629.54" y="-612.3" font-family="Helvetica,sans-Serif" font-size="9.00">AegisTimelockController</text>
+</g>
+<g id="edge7" class="edge">
+<title>Gov&#45;&gt;TL</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M434.44,-615C473.6,-615 522.36,-615 561.21,-615"/>
+<polygon fill="#64748b" stroke="#64748b" points="561.15,-618.5 571.15,-615 561.15,-611.5 561.15,-618.5"/>
+<text xml:space="preserve" text-anchor="middle" x="494.65" y="-625.5" font-family="Helvetica,sans-Serif" font-size="7.00">timelock</text>
+<text xml:space="preserve" text-anchor="middle" x="494.65" y="-617.1" font-family="Helvetica,sans-Serif" font-size="7.00">ops</text>
+</g>
+<g id="node9" class="node">
+<title>Liq</title>
+<path fill="#fed7aa" stroke="black" d="M721.59,-203C721.59,-203 537.49,-203 537.49,-203 531.49,-203 525.49,-197 525.49,-191 525.49,-191 525.49,-153 525.49,-153 525.49,-147 531.49,-141 537.49,-141 537.49,-141 721.59,-141 721.59,-141 727.59,-141 733.59,-147 733.59,-153 733.59,-153 733.59,-191 733.59,-191 733.59,-197 727.59,-203 721.59,-203"/>
+<text xml:space="preserve" text-anchor="middle" x="629.54" y="-190.9" font-family="Helvetica,sans-Serif" font-size="9.00">PublicLiquidityPool</text>
+<text xml:space="preserve" text-anchor="middle" x="629.54" y="-180.1" font-family="Helvetica,sans-Serif" font-size="9.00">TreasuryLiquidityAllocator</text>
+<text xml:space="preserve" text-anchor="middle" x="629.54" y="-169.3" font-family="Helvetica,sans-Serif" font-size="9.00">PoolPriceValidator (+Enhanced)</text>
+<text xml:space="preserve" text-anchor="middle" x="629.54" y="-158.5" font-family="Helvetica,sans-Serif" font-size="9.00">MultiOracleAggregator</text>
+<text xml:space="preserve" text-anchor="middle" x="629.54" y="-147.7" font-family="Helvetica,sans-Serif" font-size="9.00">ChainlinkAdapter · API3 · RedStone · Supra …</text>
+</g>
+<g id="edge13" class="edge">
+<title>TD&#45;&gt;Liq</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M455.06,-368.2C460.9,-364.7 466.55,-360.97 471.81,-357 525.97,-316.2 574.03,-253.5 602.22,-212.61"/>
+<polygon fill="#64748b" stroke="#64748b" points="605.02,-214.71 607.76,-204.47 599.24,-210.77 605.02,-214.71"/>
+<text xml:space="preserve" text-anchor="middle" x="494.65" y="-359.46" font-family="Helvetica,sans-Serif" font-size="7.00">liquidity</text>
+<text xml:space="preserve" text-anchor="middle" x="494.65" y="-351.06" font-family="Helvetica,sans-Serif" font-size="7.00">deploy</text>
+</g>
+<g id="node6" class="node">
+<title>DX</title>
+<path fill="#bae6fd" stroke="black" d="M150.31,-67.6C150.31,-67.6 52.78,-67.6 52.78,-67.6 46.78,-67.6 40.78,-61.6 40.78,-55.6 40.78,-55.6 40.78,-28.4 40.78,-28.4 40.78,-22.4 46.78,-16.4 52.78,-16.4 52.78,-16.4 150.31,-16.4 150.31,-16.4 156.31,-16.4 162.31,-22.4 162.31,-28.4 162.31,-28.4 162.31,-55.6 162.31,-55.6 162.31,-61.6 156.31,-67.6 150.31,-67.6"/>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-55.5" font-family="Helvetica,sans-Serif" font-size="9.00">AegisPublicPoolRouter</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-44.7" font-family="Helvetica,sans-Serif" font-size="9.00">RFQIntentSettlement</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-33.9" font-family="Helvetica,sans-Serif" font-size="9.00">SignedLimitOrderRegistry</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-23.1" font-family="Helvetica,sans-Serif" font-size="9.00">TransparentEscrowOrders</text>
+</g>
+<g id="edge11" class="edge">
+<title>DX&#45;&gt;DeFi</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M154.68,-67.99C192.16,-86.68 243.33,-112.2 285.61,-133.28"/>
+<polygon fill="#64748b" stroke="#64748b" points="284,-136.39 294.52,-137.72 287.13,-130.12 284,-136.39"/>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-121.4" font-family="Helvetica,sans-Serif" font-size="7.00">transparent</text>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-113" font-family="Helvetica,sans-Serif" font-size="7.00">legs</text>
+</g>
+<g id="edge8" class="edge">
+<title>DeFi&#45;&gt;Liq</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M432.73,-172C457.43,-172 486.13,-172 513.81,-172"/>
+<polygon fill="#64748b" stroke="#64748b" points="513.67,-175.5 523.67,-172 513.67,-168.5 513.67,-175.5"/>
+<text xml:space="preserve" text-anchor="middle" x="494.65" y="-182.5" font-family="Helvetica,sans-Serif" font-size="7.00">pools /</text>
+<text xml:space="preserve" text-anchor="middle" x="494.65" y="-174.1" font-family="Helvetica,sans-Serif" font-size="7.00">price</text>
+</g>
+<g id="node8" class="node">
+<title>TR</title>
+<path fill="#fef08a" stroke="black" d="M154.82,-167.6C154.82,-167.6 48.27,-167.6 48.27,-167.6 42.27,-167.6 36.27,-161.6 36.27,-155.6 36.27,-155.6 36.27,-128.4 36.27,-128.4 36.27,-122.4 42.27,-116.4 48.27,-116.4 48.27,-116.4 154.82,-116.4 154.82,-116.4 160.82,-116.4 166.82,-122.4 166.82,-128.4 166.82,-128.4 166.82,-155.6 166.82,-155.6 166.82,-161.6 160.82,-167.6 154.82,-167.6"/>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-155.5" font-family="Helvetica,sans-Serif" font-size="9.00">DaoDynamicRevenueRouter</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-144.7" font-family="Helvetica,sans-Serif" font-size="9.00">TreasuryBondAuction</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-133.9" font-family="Helvetica,sans-Serif" font-size="9.00">LiquidityMiningGauge</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-123.1" font-family="Helvetica,sans-Serif" font-size="9.00">(per&#45;pool USDC + SONIC)</text>
+</g>
+<g id="edge9" class="edge">
+<title>TR&#45;&gt;DeFi</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M167,-149.42C202.53,-153.5 246.92,-158.61 284.5,-162.94"/>
+<polygon fill="#64748b" stroke="#64748b" points="284.09,-166.41 294.42,-164.08 284.89,-159.46 284.09,-166.41"/>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-168.4" font-family="Helvetica,sans-Serif" font-size="7.00">rewards /</text>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-160" font-family="Helvetica,sans-Serif" font-size="7.00">tokens</text>
+</g>
+<g id="edge10" class="edge">
+<title>TR&#45;&gt;Liq</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M167.29,-118.66C194.52,-110.02 226.78,-101.28 256.73,-97 351.36,-83.47 378.59,-75.84 471.81,-97 505.09,-104.55 539.55,-120.07 567.66,-135.04"/>
+<polygon fill="#64748b" stroke="#64748b" points="565.93,-138.09 576.39,-139.8 569.28,-131.94 565.93,-138.09"/>
+</g>
+<g id="node12" class="node">
+<title>FeeM</title>
+<path fill="#ffedd5" stroke="black" d="M175.09,-252C175.09,-252 28,-252 28,-252 22,-252 16,-246 16,-240 16,-240 16,-228 16,-228 16,-222 22,-216 28,-216 28,-216 175.09,-216 175.09,-216 181.09,-216 187.09,-222 187.09,-228 187.09,-228 187.09,-240 187.09,-240 187.09,-246 181.09,-252 175.09,-252"/>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-236.7" font-family="Helvetica,sans-Serif" font-size="9.00">AGSFeeMonetization</text>
+<text xml:space="preserve" text-anchor="middle" x="101.55" y="-225.9" font-family="Helvetica,sans-Serif" font-size="9.00">FeeMonetizationGovernanceExtension</text>
+</g>
+<g id="edge12" class="edge">
+<title>FeeM&#45;&gt;DeFi</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M180.07,-215.57C213.11,-207.71 251.6,-198.56 284.75,-190.67"/>
+<polygon fill="#64748b" stroke="#64748b" points="285.38,-194.12 294.3,-188.4 283.76,-187.31 285.38,-194.12"/>
+<text xml:space="preserve" text-anchor="middle" x="225.91" y="-210.65" font-family="Helvetica,sans-Serif" font-size="7.00">S rewards</text>
+</g>
+</g>
+</svg>

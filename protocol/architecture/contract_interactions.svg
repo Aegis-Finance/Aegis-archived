@@ -1,0 +1,1146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="4572pt" height="1649pt"
+ viewBox="0.00 0.00 4572.00 1649.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1644.8)">
+<title>ContractInteractions</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-1644.8 4567.66,-1644.8 4567.66,4 -4,4"/>
+<g id="node1" class="node">
+<title>PrivateTokenContract</title>
+<polygon fill="#e3f2fd" stroke="black" points="1649.91,-699.5 1649.91,-849.9 2008.28,-849.9 2008.28,-699.5 1649.91,-699.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1701.43" y="-772" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateTokenContract</text>
+<polyline fill="none" stroke="black" points="1752.95,-699.5 1752.95,-849.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.61" y="-837.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ shield(mint&#45;optimized proof)</text>
+<polyline fill="none" stroke="black" points="1752.95,-831.1 2008.28,-831.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.61" y="-819" font-family="Helvetica,sans-Serif" font-size="9.00">+ unshield(transfer&#45;unshield proof)</text>
+<polyline fill="none" stroke="black" points="1752.95,-812.3 2008.28,-812.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.61" y="-800.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ shieldedTransfer(shielded&#45;transfer proof)</text>
+<polyline fill="none" stroke="black" points="1752.95,-793.5 2008.28,-793.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.61" y="-781.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ transfer / transferFrom (transparent ERC&#45;20)</text>
+<polyline fill="none" stroke="black" points="1752.95,-774.7 2008.28,-774.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.61" y="-762.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ transferToPool / commitment&#45;internal / commitment&#45;action</text>
+<polyline fill="none" stroke="black" points="1752.95,-755.9 2008.28,-755.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.61" y="-743.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ approve / allowance / balanceOf</text>
+<polyline fill="none" stroke="black" points="1752.95,-737.1 2008.28,-737.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.61" y="-725" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; commitments / nullifiers / transparentBalances</text>
+<polyline fill="none" stroke="black" points="1752.95,-718.3 2008.28,-718.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1880.61" y="-706.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ publicEntryEnabled / authorizeContract (governance)</text>
+</g>
+<g id="node11" class="node">
+<title>AGSFeeMonetization</title>
+<polygon fill="#fff4d6" stroke="black" points="2120.3,-1047.7 2120.3,-1141.7 2538.73,-1141.7 2538.73,-1047.7 2120.3,-1047.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2171.07" y="-1092" font-family="Helvetica,sans-Serif" font-size="9.00">AGSFeeMonetization</text>
+<polyline fill="none" stroke="black" points="2221.85,-1047.7 2221.85,-1141.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2380.29" y="-1129.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ claimFromFeeM()</text>
+<polyline fill="none" stroke="black" points="2221.85,-1122.9 2538.73,-1122.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2380.29" y="-1110.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ updateRewardContracts(staking, farming, rewards, governance, treasury)</text>
+<polyline fill="none" stroke="black" points="2221.85,-1104.1 2538.73,-1104.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2380.29" y="-1092" font-family="Helvetica,sans-Serif" font-size="9.00">+ registerWithFeeM()</text>
+<polyline fill="none" stroke="black" points="2221.85,-1085.3 2538.73,-1085.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2380.29" y="-1073.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; sToken: IERC20</text>
+<polyline fill="none" stroke="black" points="2221.85,-1066.5 2538.73,-1066.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2380.29" y="-1054.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; rewardConfig</text>
+</g>
+<g id="edge65" class="edge">
+<title>PrivateTokenContract&#45;&gt;AGSFeeMonetization</title>
+<path fill="none" stroke="#ea580c" d="M1900.35,-850.28C1935.81,-885.59 1980.86,-926.41 2026.28,-956.7 2077.01,-990.53 2137.37,-1019.95 2190.77,-1042.83"/>
+<polygon fill="#ea580c" stroke="#ea580c" points="2189.38,-1046.05 2199.96,-1046.73 2192.12,-1039.6 2189.38,-1046.05"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-1000.65" font-family="Helvetica,sans-Serif" font-size="8.00">route fees</text>
+</g>
+<g id="node14" class="node">
+<title>PrivateAMM</title>
+<polygon fill="#dcfce7" stroke="black" points="3377.05,-492.7 3377.05,-680.7 3671.93,-680.7 3671.93,-492.7 3377.05,-492.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3426.57" y="-584" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateAMMContract</text>
+<polyline fill="none" stroke="black" points="3476.08,-492.7 3476.08,-680.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-668.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ createPool(tokenB, proof, publicInputs)</text>
+<polyline fill="none" stroke="black" points="3476.08,-661.9 3671.93,-661.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-649.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ addLiquidity(poolId, proof, publicInputs)</text>
+<polyline fill="none" stroke="black" points="3476.08,-643.1 3671.93,-643.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-631" font-family="Helvetica,sans-Serif" font-size="9.00">+ removeLiquidity(poolId, proof, publicInputs)</text>
+<polyline fill="none" stroke="black" points="3476.08,-624.3 3671.93,-624.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-612.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ swap(poolId, proof, publicInputs)</text>
+<polyline fill="none" stroke="black" points="3476.08,-605.5 3671.93,-605.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-593.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; pools: mapping</text>
+<polyline fill="none" stroke="black" points="3476.08,-586.7 3671.93,-586.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-574.6" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; flashLoanData: mapping</text>
+<polyline fill="none" stroke="black" points="3476.08,-567.9 3671.93,-567.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-555.8" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; ammNullifiers: mapping</text>
+<polyline fill="none" stroke="black" points="3476.08,-549.1 3671.93,-549.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-537" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; liquidityCommitments: mapping</text>
+<polyline fill="none" stroke="black" points="3476.08,-530.3 3671.93,-530.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-518.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; swapCommitments: mapping</text>
+<polyline fill="none" stroke="black" points="3476.08,-511.5 3671.93,-511.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3574" y="-499.4" font-family="Helvetica,sans-Serif" font-size="9.00">Verified (25+ rules)</text>
+</g>
+<g id="edge9" class="edge">
+<title>PrivateTokenContract&#45;&gt;PrivateAMM</title>
+<path fill="none" stroke="#16a34a" d="M1901.47,-699.27C1936.17,-666.92 1980.27,-631.6 2026.28,-609.7 2064.7,-591.42 2078.23,-598.06 2120.3,-591.7 2414.32,-547.26 2490.36,-534.3 2787.59,-543.1 2986.92,-549 3216.23,-563.87 3365.17,-574.6"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="3364.91,-578.1 3375.14,-575.33 3365.42,-571.11 3364.91,-578.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-545.5" font-family="Helvetica,sans-Serif" font-size="8.00">shielded AGS</text>
+</g>
+<g id="node15" class="node">
+<title>PrivateLending</title>
+<polygon fill="#dcfce7" stroke="black" points="2556.73,-562.1 2556.73,-637.3 2787.59,-637.3 2787.59,-562.1 2556.73,-562.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2611.76" y="-597" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateLendingContract</text>
+<polyline fill="none" stroke="black" points="2666.79,-562.1 2666.79,-637.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2727.19" y="-625.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ deposit(proof, amount)</text>
+<polyline fill="none" stroke="black" points="2666.79,-618.5 2787.59,-618.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2727.19" y="-606.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ withdraw(proof, amount)</text>
+<polyline fill="none" stroke="black" points="2666.79,-599.7 2787.59,-599.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2727.19" y="-587.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ borrow(proof, collateral)</text>
+<polyline fill="none" stroke="black" points="2666.79,-580.9 2787.59,-580.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2727.19" y="-568.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ liquidate(proof, target)</text>
+</g>
+<g id="edge10" class="edge">
+<title>PrivateTokenContract&#45;&gt;PrivateLending</title>
+<path fill="none" stroke="#16a34a" d="M1909.13,-699.23C1942.62,-671.99 1983.72,-644.25 2026.28,-629.1 2118.5,-596.27 2385.13,-594.55 2545.21,-596.78"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="2544.98,-600.27 2555.03,-596.92 2545.09,-593.27 2544.98,-600.27"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-631.5" font-family="Helvetica,sans-Serif" font-size="8.00">shielded AGS</text>
+</g>
+<g id="node16" class="node">
+<title>PrivateDerivatives</title>
+<polygon fill="#dcfce7" stroke="black" points="3407.07,-417.5 3407.07,-473.9 3641.91,-473.9 3641.91,-417.5 3407.07,-417.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3451.34" y="-443" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateDerivatives</text>
+<polyline fill="none" stroke="black" points="3495.6,-417.5 3495.6,-473.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3568.75" y="-461.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ createContract(proof, params)</text>
+<polyline fill="none" stroke="black" points="3495.6,-455.1 3641.91,-455.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3568.75" y="-443" font-family="Helvetica,sans-Serif" font-size="9.00">+ settle(proof, contractId)</text>
+<polyline fill="none" stroke="black" points="3495.6,-436.3 3641.91,-436.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3568.75" y="-424.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ adjustMargin(proof, contractId)</text>
+</g>
+<g id="edge11" class="edge">
+<title>PrivateTokenContract&#45;&gt;PrivateDerivatives</title>
+<path fill="none" stroke="#16a34a" d="M1891.36,-699.28C1944.57,-640.87 2027.51,-565.54 2120.3,-538.7 2574.75,-407.24 3145.16,-421.51 3395.62,-436.21"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="3395.24,-439.69 3405.43,-436.8 3395.66,-432.71 3395.24,-439.69"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-455.7" font-family="Helvetica,sans-Serif" font-size="8.00">shielded AGS</text>
+</g>
+<g id="node17" class="node">
+<title>PrivateYieldFarming</title>
+<polygon fill="#dcfce7" stroke="black" points="2832.09,-988.7 2832.09,-1082.7 3044.42,-1082.7 3044.42,-988.7 2832.09,-988.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2880.61" y="-1033" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateYieldFarming</text>
+<polyline fill="none" stroke="black" points="2929.12,-988.7 2929.12,-1082.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2986.77" y="-1070.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ deposit(proof, poolId)</text>
+<polyline fill="none" stroke="black" points="2929.12,-1063.9 3044.42,-1063.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2986.77" y="-1051.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ withdraw(proof, poolId)</text>
+<polyline fill="none" stroke="black" points="2929.12,-1045.1 3044.42,-1045.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2986.77" y="-1033" font-family="Helvetica,sans-Serif" font-size="9.00">+ claimRewards(proof)</text>
+<polyline fill="none" stroke="black" points="2929.12,-1026.3 3044.42,-1026.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2986.77" y="-1014.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; pools: mapping</text>
+<polyline fill="none" stroke="black" points="2929.12,-1007.5 3044.42,-1007.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2986.77" y="-995.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; epochConfig</text>
+</g>
+<g id="edge12" class="edge">
+<title>PrivateTokenContract&#45;&gt;PrivateYieldFarming</title>
+<path fill="none" stroke="#16a34a" d="M1920.26,-850.4C1951.96,-873.3 1989.01,-896.19 2026.28,-910.7 2098.92,-938.98 2591.05,-996.88 2820.24,-1022.73"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="2819.79,-1026.2 2830.12,-1023.84 2820.57,-1019.25 2819.79,-1026.2"/>
+<text xml:space="preserve" text-anchor="middle" x="2329.52" y="-991.27" font-family="Helvetica,sans-Serif" font-size="8.00">shielded AGS</text>
+</g>
+<g id="node21" class="node">
+<title>PrivateStaking</title>
+<polygon fill="#dcfce7" stroke="black" points="3412.07,-891.7 3412.07,-985.7 3636.92,-985.7 3636.92,-891.7 3412.07,-891.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3466.09" y="-936" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateStakingContract</text>
+<polyline fill="none" stroke="black" points="3520.11,-891.7 3520.11,-985.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3578.51" y="-973.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ stake(proof, amount)</text>
+<polyline fill="none" stroke="black" points="3520.11,-966.9 3636.92,-966.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3578.51" y="-954.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ unstake(proof, amount)</text>
+<polyline fill="none" stroke="black" points="3520.11,-948.1 3636.92,-948.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3578.51" y="-936" font-family="Helvetica,sans-Serif" font-size="9.00">+ harvest(proof)</text>
+<polyline fill="none" stroke="black" points="3520.11,-929.3 3636.92,-929.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3578.51" y="-917.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; stakingEpochs</text>
+<polyline fill="none" stroke="black" points="3520.11,-910.5 3636.92,-910.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3578.51" y="-898.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; rewardVault</text>
+</g>
+<g id="edge13" class="edge">
+<title>PrivateTokenContract&#45;&gt;PrivateStaking</title>
+<path fill="none" stroke="#16a34a" d="M2008.76,-848.21C2045.1,-860.27 2083.48,-871.01 2120.3,-877.7 2187.95,-890 3289.55,-892.33 3357.8,-900.7 3371.81,-902.42 3386.36,-904.82 3400.77,-907.59"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="3399.77,-910.96 3410.26,-909.48 3401.14,-904.09 3399.77,-910.96"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-893.51" font-family="Helvetica,sans-Serif" font-size="8.00">shielded AGS</text>
+</g>
+<g id="node22" class="node">
+<title>DecentralizedPrivacyRewards</title>
+<polygon fill="#dcfce7" stroke="black" points="2805.59,-791.5 2805.59,-847.9 3070.93,-847.9 3070.93,-791.5 2805.59,-791.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2873.61" y="-817" font-family="Helvetica,sans-Serif" font-size="9.00">DecentralizedPrivacyRewards</text>
+<polyline fill="none" stroke="black" points="2941.63,-791.5 2941.63,-847.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3006.28" y="-835.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ submitRewardProof(proof)</text>
+<polyline fill="none" stroke="black" points="2941.63,-829.1 3070.93,-829.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3006.28" y="-817" font-family="Helvetica,sans-Serif" font-size="9.00">+ fundPool(amount)</text>
+<polyline fill="none" stroke="black" points="2941.63,-810.3 3070.93,-810.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3006.28" y="-798.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ adjustEpoch(params)</text>
+</g>
+<g id="edge14" class="edge">
+<title>PrivateTokenContract&#45;&gt;DecentralizedPrivacyRewards</title>
+<path fill="none" stroke="#16a34a" d="M1991.92,-699.12C2032.92,-683.41 2077.5,-669.18 2120.3,-661.1 2303.05,-626.61 2356.64,-623.35 2538.73,-661.1 2665.3,-687.34 2684.72,-730.9 2805.59,-776.7 2815.08,-780.3 2825.03,-783.88 2835.02,-787.35"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="2833.83,-790.64 2844.42,-790.58 2836.1,-784.02 2833.83,-790.64"/>
+<text xml:space="preserve" text-anchor="middle" x="2329.52" y="-663.5" font-family="Helvetica,sans-Serif" font-size="8.00">shielded AGS</text>
+</g>
+<g id="node23" class="node">
+<title>DecentralizedInsurance</title>
+<polygon fill="#dcfce7" stroke="black" points="2205.34,-1199.5 2205.34,-1255.9 2453.69,-1255.9 2453.69,-1199.5 2205.34,-1199.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2260.62" y="-1225" font-family="Helvetica,sans-Serif" font-size="9.00">DecentralizedInsurance</text>
+<polyline fill="none" stroke="black" points="2315.9,-1199.5 2315.9,-1255.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2384.79" y="-1243.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ underwrite(proof, risk)</text>
+<polyline fill="none" stroke="black" points="2315.9,-1237.1 2453.69,-1237.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2384.79" y="-1225" font-family="Helvetica,sans-Serif" font-size="9.00">+ claim(proof, policyId)</text>
+<polyline fill="none" stroke="black" points="2315.9,-1218.3 2453.69,-1218.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2384.79" y="-1206.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ resolveClaim(proof, policyId)</text>
+</g>
+<g id="edge15" class="edge">
+<title>PrivateTokenContract&#45;&gt;DecentralizedInsurance</title>
+<path fill="none" stroke="#16a34a" d="M1843.78,-850.18C1865.16,-944.64 1916.05,-1103.84 2026.28,-1184.7 2073.95,-1219.67 2137.48,-1232.33 2193.98,-1235.48"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="2193.52,-1238.96 2203.67,-1235.92 2193.84,-1231.97 2193.52,-1238.96"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-1222.39" font-family="Helvetica,sans-Serif" font-size="8.00">shielded AGS</text>
+</g>
+<g id="node24" class="node">
+<title>AegisCrowdShield</title>
+<polygon fill="#cffafe" stroke="black" points="2131.81,-115.1 2131.81,-284.3 2527.23,-284.3 2527.23,-115.1 2131.81,-115.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2176.58" y="-197" font-family="Helvetica,sans-Serif" font-size="9.00">AegisCrowdShield</text>
+<polyline fill="none" stroke="black" points="2221.35,-115.1 2221.35,-284.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-272.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ createCampaign(target, duration, token, commitment, isPrivate, config)</text>
+<polyline fill="none" stroke="black" points="2221.35,-265.5 2527.23,-265.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-253.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ contribute(campaignId, amount, nullifier)</text>
+<polyline fill="none" stroke="black" points="2221.35,-246.7 2527.23,-246.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-234.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ withdrawFunds(campaignId)</text>
+<polyline fill="none" stroke="black" points="2221.35,-227.9 2527.23,-227.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-215.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ disputeCampaign(campaignId, stake)</text>
+<polyline fill="none" stroke="black" points="2221.35,-209.1 2527.23,-209.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-197" font-family="Helvetica,sans-Serif" font-size="9.00">+ resolveDispute(disputeId, ruling)</text>
+<polyline fill="none" stroke="black" points="2221.35,-190.3 2527.23,-190.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-178.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; campaigns: mapping</text>
+<polyline fill="none" stroke="black" points="2221.35,-171.5 2527.23,-171.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-159.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; contributions: mapping</text>
+<polyline fill="none" stroke="black" points="2221.35,-152.7 2527.23,-152.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-140.6" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; disputes: mapping</text>
+<polyline fill="none" stroke="black" points="2221.35,-133.9 2527.23,-133.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2374.29" y="-121.8" font-family="Helvetica,sans-Serif" font-size="9.00">Verified (9 rules)</text>
+</g>
+<g id="edge16" class="edge">
+<title>PrivateTokenContract&#45;&gt;AegisCrowdShield</title>
+<path fill="none" stroke="#16a34a" d="M1860.84,-699.23C1894.05,-623.78 1952.28,-507.2 2026.28,-423.1 2070.09,-373.31 2126.76,-327.84 2179.17,-291.1"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="2181.1,-294.02 2187.32,-285.45 2177.11,-288.27 2181.1,-294.02"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-425.5" font-family="Helvetica,sans-Serif" font-size="8.00">shielded AGS</text>
+</g>
+<g id="node27" class="node">
+<title>OnChainPrivacyLeaderboard</title>
+<polygon fill="#e0f2fe" stroke="black" points="3088.93,-284.5 3088.93,-340.9 3357.8,-340.9 3357.8,-284.5 3088.93,-284.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3154.96" y="-310" font-family="Helvetica,sans-Serif" font-size="9.00">OnChainPrivacyLeaderboard</text>
+<polyline fill="none" stroke="black" points="3221,-284.5 3221,-340.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3289.4" y="-328.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ submitAchievement(proof)</text>
+<polyline fill="none" stroke="black" points="3221,-322.1 3357.8,-322.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3289.4" y="-310" font-family="Helvetica,sans-Serif" font-size="9.00">+ updateLibertyCycle(params)</text>
+<polyline fill="none" stroke="black" points="3221,-303.3 3357.8,-303.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3289.4" y="-291.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ claimBadge(proof)</text>
+</g>
+<g id="edge75" class="edge">
+<title>PrivateTokenContract&#45;&gt;OnChainPrivacyLeaderboard</title>
+<path fill="none" stroke="#0ea5e9" d="M1857.69,-699.1C1887.65,-628.75 1942.73,-527.37 2026.28,-476.7 2316.95,-300.41 2451.46,-453.56 2787.59,-402.7 2889.99,-387.21 3004.67,-363.18 3090.53,-343.85"/>
+<polygon fill="#0ea5e9" stroke="#0ea5e9" points="3091.19,-347.29 3100.17,-341.67 3089.64,-340.47 3091.19,-347.29"/>
+<text xml:space="preserve" text-anchor="middle" x="2329.52" y="-429.52" font-family="Helvetica,sans-Serif" font-size="8.00">balances</text>
+</g>
+<g id="node30" class="node">
+<title>RFQIntentSettlement</title>
+<polygon fill="#e0f7fa" stroke="black" points="2236.23,-830.9 2236.23,-868.5 2422.81,-868.5 2422.81,-830.9 2236.23,-830.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2286.5" y="-847" font-family="Helvetica,sans-Serif" font-size="9.00">RFQIntentSettlement</text>
+<polyline fill="none" stroke="black" points="2336.76,-830.9 2336.76,-868.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2379.79" y="-856.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ fillIntent(...)</text>
+<polyline fill="none" stroke="black" points="2336.76,-849.7 2422.81,-849.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2379.79" y="-837.6" font-family="Helvetica,sans-Serif" font-size="9.00">EIP&#45;712 one&#45;shot</text>
+</g>
+<g id="edge49" class="edge">
+<title>PrivateTokenContract&#45;&gt;RFQIntentSettlement</title>
+<path fill="none" stroke="#0d9488" d="M2008.4,-804.35C2045.36,-810.28 2084.08,-816.33 2120.3,-821.7 2154.26,-826.73 2191.39,-831.85 2224.77,-836.31"/>
+<polygon fill="#0d9488" stroke="#0d9488" points="2224.06,-839.74 2234.43,-837.59 2224.98,-832.8 2224.06,-839.74"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-820.57" font-family="Helvetica,sans-Serif" font-size="8.00">allowance fills</text>
+</g>
+<g id="node31" class="node">
+<title>SignedLimitOrderRegistry</title>
+<polygon fill="#e0f7fa" stroke="black" points="2217.86,-755.5 2217.86,-811.9 2441.17,-811.9 2441.17,-755.5 2217.86,-755.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2277.38" y="-781" font-family="Helvetica,sans-Serif" font-size="9.00">SignedLimitOrderRegistry</text>
+<polyline fill="none" stroke="black" points="2336.9,-755.5 2336.9,-811.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2389.04" y="-799.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ createLimitOrder(...)</text>
+<polyline fill="none" stroke="black" points="2336.9,-793.1 2441.17,-793.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2389.04" y="-781" font-family="Helvetica,sans-Serif" font-size="9.00">+ fillOrder(...)</text>
+<polyline fill="none" stroke="black" points="2336.9,-774.3 2441.17,-774.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2389.04" y="-762.2" font-family="Helvetica,sans-Serif" font-size="9.00">resting ERC20 limits</text>
+</g>
+<g id="edge50" class="edge">
+<title>PrivateTokenContract&#45;&gt;SignedLimitOrderRegistry</title>
+<path fill="none" stroke="#0d9488" d="M2008.63,-777.92C2074.1,-779.11 2146.67,-780.42 2206.12,-781.49"/>
+<polygon fill="#0d9488" stroke="#0d9488" points="2205.87,-784.99 2215.93,-781.67 2205.99,-777.99 2205.87,-784.99"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-781.87" font-family="Helvetica,sans-Serif" font-size="8.00">limit escrows</text>
+</g>
+<g id="node32" class="node">
+<title>TransparentEscrowOrders</title>
+<polygon fill="#e0f7fa" stroke="black" points="2214.73,-680.5 2214.73,-736.9 2444.31,-736.9 2444.31,-680.5 2214.73,-680.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2275.5" y="-706" font-family="Helvetica,sans-Serif" font-size="9.00">TransparentEscrowOrders</text>
+<polyline fill="none" stroke="black" points="2336.27,-680.5 2336.27,-736.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2390.29" y="-724.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ createSellOrder(...)</text>
+<polyline fill="none" stroke="black" points="2336.27,-718.1 2444.31,-718.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2390.29" y="-706" font-family="Helvetica,sans-Serif" font-size="9.00">+ fillSellOrder(id)</text>
+<polyline fill="none" stroke="black" points="2336.27,-699.3 2444.31,-699.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2390.29" y="-687.2" font-family="Helvetica,sans-Serif" font-size="9.00">fixed AGS↔quote OTC</text>
+</g>
+<g id="edge48" class="edge">
+<title>PrivateTokenContract&#45;&gt;TransparentEscrowOrders</title>
+<path fill="none" stroke="#0d9488" d="M2008.63,-751.06C2073.05,-742.53 2144.35,-733.09 2203.25,-725.29"/>
+<polygon fill="#0d9488" stroke="#0d9488" points="2203.52,-728.78 2212.98,-724 2202.6,-721.84 2203.52,-728.78"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-750.01" font-family="Helvetica,sans-Serif" font-size="8.00">AGS escrow</text>
+</g>
+<g id="node2" class="node">
+<title>VerifierFactory</title>
+<polygon fill="#fef9c3" stroke="black" points="4285.03,-605.7 4285.03,-699.7 4521.36,-699.7 4521.36,-605.7 4285.03,-605.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4322.29" y="-650" font-family="Helvetica,sans-Serif" font-size="9.00">VerifierFactory</text>
+<polyline fill="none" stroke="black" points="4359.54,-605.7 4359.54,-699.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4440.45" y="-687.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ registerCircuit(id, verifier)</text>
+<polyline fill="none" stroke="black" points="4359.54,-680.9 4521.36,-680.9"/>
+<text xml:space="preserve" text-anchor="middle" x="4440.45" y="-668.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ verifierFor(id)</text>
+<polyline fill="none" stroke="black" points="4359.54,-662.1 4521.36,-662.1"/>
+<text xml:space="preserve" text-anchor="middle" x="4440.45" y="-650" font-family="Helvetica,sans-Serif" font-size="9.00">+ setVerifierImplementation(id, addr)</text>
+<polyline fill="none" stroke="black" points="4359.54,-643.3 4521.36,-643.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4440.45" y="-631.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; verifiers: mapping</text>
+<polyline fill="none" stroke="black" points="4359.54,-624.5 4521.36,-624.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4440.45" y="-612.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; circuitCatalog: enum</text>
+</g>
+<g id="node3" class="node">
+<title>RecursiveProofAggregator</title>
+<polygon fill="#fef9c3" stroke="black" points="3828.44,-189.5 3828.44,-245.9 4068.79,-245.9 4068.79,-189.5 3828.44,-189.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3889.46" y="-215" font-family="Helvetica,sans-Serif" font-size="9.00">RecursiveProofAggregator</text>
+<polyline fill="none" stroke="black" points="3950.49,-189.5 3950.49,-245.9"/>
+<text xml:space="preserve" text-anchor="middle" x="4009.64" y="-233.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ aggregate(batch)</text>
+<polyline fill="none" stroke="black" points="3950.49,-227.1 4068.79,-227.1"/>
+<text xml:space="preserve" text-anchor="middle" x="4009.64" y="-215" font-family="Helvetica,sans-Serif" font-size="9.00">+ verifyAggregated(proof)</text>
+<polyline fill="none" stroke="black" points="3950.49,-208.3 4068.79,-208.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4009.64" y="-196.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; batchQueue: mapping</text>
+</g>
+<g id="edge1" class="edge">
+<title>RecursiveProofAggregator&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M4068.97,-206.99C4121.29,-208.25 4180.66,-218.44 4224.73,-251.1 4336.94,-334.25 4379.43,-504.09 4394.53,-593.94"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="4391.07,-594.47 4396.12,-603.79 4397.98,-593.36 4391.07,-594.47"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-253.5" font-family="Helvetica,sans-Serif" font-size="8.00">aggregate()</text>
+</g>
+<g id="node4" class="node">
+<title>ProofLibraries</title>
+<polygon fill="#f1f5f9" stroke="black" points="3805.45,-517.1 3805.45,-592.3 4091.78,-592.3 4091.78,-517.1 3805.45,-517.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3871.97" y="-552" font-family="Helvetica,sans-Serif" font-size="9.00">Proof / Commitment Libraries</text>
+<polyline fill="none" stroke="black" points="3938.48,-517.1 3938.48,-592.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4015.13" y="-580.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ verifyZKProof(ProofLib.ZKProof)</text>
+<polyline fill="none" stroke="black" points="3938.48,-573.5 4091.78,-573.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4015.13" y="-561.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ extractPublicInputs(data)</text>
+<polyline fill="none" stroke="black" points="3938.48,-554.7 4091.78,-554.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4015.13" y="-542.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ generateCommitment(secret)</text>
+<polyline fill="none" stroke="black" points="3938.48,-535.9 4091.78,-535.9"/>
+<text xml:space="preserve" text-anchor="middle" x="4015.13" y="-523.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ consumeNullifier(nullifier)</text>
+</g>
+<g id="edge2" class="edge">
+<title>ProofLibraries&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M4092.19,-585.57C4150.25,-598.14 4216.86,-612.57 4273.42,-624.82"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="4272.6,-628.22 4283.11,-626.91 4274.08,-621.38 4272.6,-628.22"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-614.88" font-family="Helvetica,sans-Serif" font-size="8.00">verifier adapters</text>
+</g>
+<g id="node5" class="node">
+<title>PrivateGovernance</title>
+<polygon fill="#fde2e4" stroke="black" points="400.29,-806.3 400.29,-919.1 652.66,-919.1 652.66,-806.3 400.29,-806.3"/>
+<text xml:space="preserve" text-anchor="middle" x="446.81" y="-860" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateGovernance</text>
+<polyline fill="none" stroke="black" points="493.33,-806.3 493.33,-919.1"/>
+<text xml:space="preserve" text-anchor="middle" x="572.99" y="-907" font-family="Helvetica,sans-Serif" font-size="9.00">+ createProposal(Proposal calldata)</text>
+<polyline fill="none" stroke="black" points="493.33,-900.3 652.66,-900.3"/>
+<text xml:space="preserve" text-anchor="middle" x="572.99" y="-888.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ vote(VoteProof)</text>
+<polyline fill="none" stroke="black" points="493.33,-881.5 652.66,-881.5"/>
+<text xml:space="preserve" text-anchor="middle" x="572.99" y="-869.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ executeProposal(id)</text>
+<polyline fill="none" stroke="black" points="493.33,-862.7 652.66,-862.7"/>
+<text xml:space="preserve" text-anchor="middle" x="572.99" y="-850.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ registerModule(id, addr)</text>
+<polyline fill="none" stroke="black" points="493.33,-843.9 652.66,-843.9"/>
+<text xml:space="preserve" text-anchor="middle" x="572.99" y="-831.8" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; proposals: mapping</text>
+<polyline fill="none" stroke="black" points="493.33,-825.1 652.66,-825.1"/>
+<text xml:space="preserve" text-anchor="middle" x="572.99" y="-813" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; governanceState</text>
+</g>
+<g id="edge80" class="edge">
+<title>PrivateGovernance&#45;&gt;ProofLibraries</title>
+<path fill="none" stroke="#94a3b8" stroke-dasharray="5,2" d="M531.98,-806.09C543.57,-700.06 583.99,-471.36 721.57,-350.7 776.91,-302.16 809.16,-312.7 882.77,-312.7 882.77,-312.7 882.77,-312.7 2065.29,-312.7 2087.63,-312.7 3651.7,-358.53 3673.18,-364.7 3713.94,-376.41 3731.17,-378.07 3755.66,-412.7 3780.47,-447.79 3744.46,-476.17 3773.66,-507.7 3780.15,-514.71 3787.57,-520.72 3795.6,-525.86"/>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="3793.59,-528.74 3803.99,-530.75 3797.11,-522.69 3793.59,-528.74"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-315.1" font-family="Helvetica,sans-Serif" font-size="8.00">zk helpers</text>
+</g>
+<g id="node6" class="node">
+<title>GovernanceCore</title>
+<polygon fill="#fde2e4" stroke="black" points="769.35,-755.1 769.35,-830.3 998.2,-830.3 998.2,-755.1 769.35,-755.1"/>
+<text xml:space="preserve" text-anchor="middle" x="811.62" y="-790" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceCore</text>
+<polyline fill="none" stroke="black" points="853.89,-755.1 853.89,-830.3"/>
+<text xml:space="preserve" text-anchor="middle" x="926.04" y="-818.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ registerService(bytes32, addr)</text>
+<polyline fill="none" stroke="black" points="853.89,-811.5 998.2,-811.5"/>
+<text xml:space="preserve" text-anchor="middle" x="926.04" y="-799.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ setTreasury(addr)</text>
+<polyline fill="none" stroke="black" points="853.89,-792.7 998.2,-792.7"/>
+<text xml:space="preserve" text-anchor="middle" x="926.04" y="-780.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ routeCall(target, data)</text>
+<polyline fill="none" stroke="black" points="853.89,-773.9 998.2,-773.9"/>
+<text xml:space="preserve" text-anchor="middle" x="926.04" y="-761.8" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; registry: mapping</text>
+</g>
+<g id="edge25" class="edge">
+<title>PrivateGovernance&#45;&gt;GovernanceCore</title>
+<path fill="none" stroke="#b91c1c" d="M652.99,-837.97C687.05,-831.26 723.91,-824 757.93,-817.3"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" points="758.25,-820.8 767.39,-815.43 756.9,-813.93 758.25,-820.8"/>
+<text xml:space="preserve" text-anchor="middle" x="687.11" y="-836.37" font-family="Helvetica,sans-Serif" font-size="8.00">executes</text>
+</g>
+<g id="node7" class="node">
+<title>GovernanceDelegation</title>
+<polygon fill="#fde2e4" stroke="black" points="742.06,-849.1 742.06,-924.3 1025.48,-924.3 1025.48,-849.1 742.06,-849.1"/>
+<text xml:space="preserve" text-anchor="middle" x="796.09" y="-884" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceDelegation</text>
+<polyline fill="none" stroke="black" points="850.12,-849.1 850.12,-924.3"/>
+<text xml:space="preserve" text-anchor="middle" x="937.8" y="-912.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ delegateVotingPower(proof, delegate)</text>
+<polyline fill="none" stroke="black" points="850.12,-905.5 1025.48,-905.5"/>
+<text xml:space="preserve" text-anchor="middle" x="937.8" y="-893.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ revokeDelegation(proof)</text>
+<polyline fill="none" stroke="black" points="850.12,-886.7 1025.48,-886.7"/>
+<text xml:space="preserve" text-anchor="middle" x="937.8" y="-874.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ votingPowerOf(commitment)</text>
+<polyline fill="none" stroke="black" points="850.12,-867.9 1025.48,-867.9"/>
+<text xml:space="preserve" text-anchor="middle" x="937.8" y="-855.8" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; delegations: mapping</text>
+</g>
+<g id="edge26" class="edge">
+<title>PrivateGovernance&#45;&gt;GovernanceDelegation</title>
+<path fill="none" stroke="#b91c1c" d="M652.99,-871.18C678.04,-872.87 704.61,-874.67 730.45,-876.41"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" points="730.14,-879.9 740.35,-877.08 730.61,-872.91 730.14,-879.9"/>
+<text xml:space="preserve" text-anchor="middle" x="687.11" y="-876.38" font-family="Helvetica,sans-Serif" font-size="8.00">manages</text>
+</g>
+<g id="node8" class="node">
+<title>GovernanceTreasury</title>
+<polygon fill="#fde2e4" stroke="black" points="2811.83,-1186.7 2811.83,-1280.7 3064.68,-1280.7 3064.68,-1186.7 2811.83,-1186.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2862.1" y="-1231" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceTreasury</text>
+<polyline fill="none" stroke="black" points="2912.37,-1186.7 2912.37,-1280.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.53" y="-1268.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ configureTreasury(token, wallet)</text>
+<polyline fill="none" stroke="black" points="2912.37,-1261.9 3064.68,-1261.9"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.53" y="-1249.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ queueDisbursement(request)</text>
+<polyline fill="none" stroke="black" points="2912.37,-1243.1 3064.68,-1243.1"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.53" y="-1231" font-family="Helvetica,sans-Serif" font-size="9.00">+ executeTreasuryProposal(id)</text>
+<polyline fill="none" stroke="black" points="2912.37,-1224.3 3064.68,-1224.3"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.53" y="-1212.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; treasuryState</text>
+<polyline fill="none" stroke="black" points="2912.37,-1205.5 3064.68,-1205.5"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.53" y="-1193.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; disbursements: mapping</text>
+</g>
+<g id="edge27" class="edge">
+<title>PrivateGovernance&#45;&gt;GovernanceTreasury</title>
+<path fill="none" stroke="#b91c1c" d="M542.2,-919.57C577.88,-1042.64 681.21,-1322.7 882.77,-1322.7 882.77,-1322.7 882.77,-1322.7 2330.52,-1322.7 2493.29,-1322.7 2678.04,-1290.96 2800.47,-1265.39"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" points="2800.83,-1268.89 2809.9,-1263.4 2799.39,-1262.04 2800.83,-1268.89"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-1325.1" font-family="Helvetica,sans-Serif" font-size="8.00">proposals</text>
+</g>
+<g id="node10" class="node">
+<title>TimelockController</title>
+<polygon fill="#f3e8ff" stroke="black" points="1664.65,-1351.1 1664.65,-1426.3 1993.54,-1426.3 1993.54,-1351.1 1664.65,-1351.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1710.16" y="-1386" font-family="Helvetica,sans-Serif" font-size="9.00">TimelockController</text>
+<polyline fill="none" stroke="black" points="1755.67,-1351.1 1755.67,-1426.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1874.6" y="-1414.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ schedule(target, value, data, predecessor, salt, delay)</text>
+<polyline fill="none" stroke="black" points="1755.67,-1407.5 1993.54,-1407.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1874.6" y="-1395.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ execute(target, value, data, predecessor, salt)</text>
+<polyline fill="none" stroke="black" points="1755.67,-1388.7 1993.54,-1388.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1874.6" y="-1376.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ updateDelay(newDelay)</text>
+<polyline fill="none" stroke="black" points="1755.67,-1369.9 1993.54,-1369.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1874.6" y="-1357.8" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; queuedOperations: mapping</text>
+</g>
+<g id="edge28" class="edge">
+<title>PrivateGovernance&#45;&gt;TimelockController</title>
+<path fill="none" stroke="#7c3aed" d="M536.28,-919.21C555.31,-1033.32 603.99,-1284.84 670.66,-1336.7 967.78,-1567.86 1449.08,-1488.82 1686.46,-1429.59"/>
+<polygon fill="#7c3aed" stroke="#7c3aed" points="1687.27,-1433 1696.11,-1427.16 1685.56,-1426.21 1687.27,-1433"/>
+<text xml:space="preserve" text-anchor="middle" x="1108.22" y="-1492.93" font-family="Helvetica,sans-Serif" font-size="8.00">schedule/execute</text>
+</g>
+<g id="edge29" class="edge">
+<title>PrivateGovernance&#45;&gt;AegisCrowdShield</title>
+<path fill="none" stroke="#b91c1c" d="M534.68,-805.88C552.03,-677.72 600,-371.61 670.66,-298.7 738.92,-228.26 784.68,-237.7 882.77,-237.7 882.77,-237.7 882.77,-237.7 1830.09,-237.7 1925.49,-237.7 2030.86,-230.69 2120.05,-222.7"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" points="2120.25,-226.19 2129.89,-221.8 2119.62,-219.22 2120.25,-226.19"/>
+<text xml:space="preserve" text-anchor="middle" x="1342.15" y="-240.1" font-family="Helvetica,sans-Serif" font-size="8.00">governance control</text>
+</g>
+<g id="edge30" class="edge">
+<title>GovernanceCore&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#b91c1c" d="M998.68,-783.58C1050.98,-779.83 1113.82,-775.94 1170.46,-774.1 1328.05,-768.98 1506.99,-769.55 1638.39,-771.17"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" points="1638.2,-774.67 1648.24,-771.3 1638.29,-767.67 1638.2,-774.67"/>
+<text xml:space="preserve" text-anchor="middle" x="1342.15" y="-776.5" font-family="Helvetica,sans-Serif" font-size="8.00">module registry</text>
+</g>
+<g id="node9" class="node">
+<title>GovernanceControlledEmergency</title>
+<polygon fill="#fde2e4" stroke="black" points="1209.21,-793.5 1209.21,-849.9 1475.09,-849.9 1475.09,-793.5 1209.21,-793.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1284.99" y="-819" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceControlledEmergency</text>
+<polyline fill="none" stroke="black" points="1360.78,-793.5 1360.78,-849.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1417.94" y="-837.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ schedulePause(target)</text>
+<polyline fill="none" stroke="black" points="1360.78,-831.1 1475.09,-831.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1417.94" y="-819" font-family="Helvetica,sans-Serif" font-size="9.00">+ executePause(target)</text>
+<polyline fill="none" stroke="black" points="1360.78,-812.3 1475.09,-812.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1417.94" y="-800.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ resume(target)</text>
+</g>
+<g id="edge31" class="edge">
+<title>GovernanceCore&#45;&gt;GovernanceControlledEmergency</title>
+<path fill="none" stroke="#b91c1c" d="M998.47,-799.92C1058.73,-803.75 1133.39,-808.5 1197.62,-812.58"/>
+<polygon fill="#b91c1c" stroke="#b91c1c" points="1197.35,-816.07 1207.56,-813.21 1197.8,-809.08 1197.35,-816.07"/>
+<text xml:space="preserve" text-anchor="middle" x="1108.22" y="-811.34" font-family="Helvetica,sans-Serif" font-size="8.00">appoints</text>
+</g>
+<g id="edge38" class="edge">
+<title>GovernanceTreasury&#45;&gt;AGSFeeMonetization</title>
+<path fill="none" stroke="#6366f1" d="M2811.59,-1191.69C2803.51,-1189.62 2795.46,-1187.73 2787.59,-1186.1 2686.61,-1165.16 2657.57,-1184.34 2556.73,-1162.7 2548.49,-1160.93 2546.78,-1159.24 2538.73,-1156.7 2526.98,-1152.99 2514.83,-1149.22 2502.59,-1145.46"/>
+<polygon fill="#6366f1" stroke="#6366f1" points="2503.84,-1142.19 2493.26,-1142.61 2501.79,-1148.88 2503.84,-1142.19"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-1188.5" font-family="Helvetica,sans-Serif" font-size="8.00">fund sink</text>
+</g>
+<g id="node18" class="node">
+<title>TreasuryLiquidityAllocator</title>
+<polygon fill="#dcfce7" stroke="black" points="3375.8,-1376.5 3375.8,-1526.9 3673.18,-1526.9 3673.18,-1376.5 3375.8,-1376.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3435.57" y="-1449" font-family="Helvetica,sans-Serif" font-size="9.00">TreasuryLiquidityAllocator</text>
+<polyline fill="none" stroke="black" points="3495.35,-1376.5 3495.35,-1526.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3584.26" y="-1514.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ seedPublicPools(allocations[])</text>
+<polyline fill="none" stroke="black" points="3495.35,-1508.1 3673.18,-1508.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3584.26" y="-1496" font-family="Helvetica,sans-Serif" font-size="9.00">+ wrapNative(amount)</text>
+<polyline fill="none" stroke="black" points="3495.35,-1489.3 3673.18,-1489.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3584.26" y="-1477.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ unwrapNative(amount, recipient)</text>
+<polyline fill="none" stroke="black" points="3495.35,-1470.5 3673.18,-1470.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3584.26" y="-1458.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ rescueToken(token, recipient, amount)</text>
+<polyline fill="none" stroke="black" points="3495.35,-1451.7 3673.18,-1451.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3584.26" y="-1439.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ rescueNative(recipient, amount)</text>
+<polyline fill="none" stroke="black" points="3495.35,-1432.9 3673.18,-1432.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3584.26" y="-1420.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ setPriceValidator(validator)</text>
+<polyline fill="none" stroke="black" points="3495.35,-1414.1 3673.18,-1414.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3584.26" y="-1402" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; priceValidator: PoolPriceValidator</text>
+<polyline fill="none" stroke="black" points="3495.35,-1395.3 3673.18,-1395.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3584.26" y="-1383.2" font-family="Helvetica,sans-Serif" font-size="9.00">Verified (14 checks)</text>
+</g>
+<g id="edge39" class="edge">
+<title>GovernanceTreasury&#45;&gt;TreasuryLiquidityAllocator</title>
+<path fill="none" stroke="#22c55e" d="M3065.12,-1242.33C3150.94,-1252.01 3265.34,-1272.56 3357.8,-1316.1 3386.25,-1329.5 3414,-1348.85 3438.39,-1368.76"/>
+<polygon fill="#22c55e" stroke="#22c55e" points="3436.14,-1371.44 3446.06,-1375.14 3440.62,-1366.06 3436.14,-1371.44"/>
+<text xml:space="preserve" text-anchor="middle" x="3223.37" y="-1318.5" font-family="Helvetica,sans-Serif" font-size="8.00">fund liquidity</text>
+</g>
+<g id="edge37" class="edge">
+<title>GovernanceTreasury&#45;&gt;PrivateStaking</title>
+<path fill="none" stroke="#6366f1" d="M3064.96,-1229.09C3184.04,-1224.19 3346.4,-1215.89 3357.8,-1206.7 3380.47,-1188.42 3363.1,-1169.9 3375.8,-1143.7 3402.13,-1089.39 3442.82,-1034.24 3474.83,-994.84"/>
+<polygon fill="#6366f1" stroke="#6366f1" points="3477.34,-997.3 3480.97,-987.35 3471.92,-992.86 3477.34,-997.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3223.37" y="-1230.3" font-family="Helvetica,sans-Serif" font-size="8.00">seed rewards</text>
+</g>
+<g id="edge32" class="edge">
+<title>GovernanceControlledEmergency&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#ef4444" d="M1475.34,-808.89C1525.59,-804.02 1583.86,-798.37 1638.39,-793.09"/>
+<polygon fill="#ef4444" stroke="#ef4444" points="1638.48,-796.59 1648.1,-792.14 1637.81,-789.63 1638.48,-796.59"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-804.81" font-family="Helvetica,sans-Serif" font-size="8.00">pause()</text>
+</g>
+<g id="edge33" class="edge">
+<title>TimelockController&#45;&gt;GovernanceTreasury</title>
+<path fill="none" stroke="#7c3aed" d="M1993.89,-1384.64C2247.76,-1377.61 2714.76,-1361.52 2787.59,-1336.7 2818.83,-1326.05 2849.54,-1306.9 2874.93,-1287.97"/>
+<polygon fill="#7c3aed" stroke="#7c3aed" points="2877.01,-1290.79 2882.84,-1281.94 2872.76,-1285.22 2877.01,-1290.79"/>
+<text xml:space="preserve" text-anchor="middle" x="2329.52" y="-1383.15" font-family="Helvetica,sans-Serif" font-size="8.00">queued exec</text>
+</g>
+<g id="edge34" class="edge">
+<title>TimelockController&#45;&gt;AGSFeeMonetization</title>
+<path fill="none" stroke="#7c3aed" d="M1848.04,-1350.8C1876.95,-1294.34 1939.49,-1189.4 2026.28,-1139.1 2051.5,-1124.48 2079.84,-1114.09 2108.77,-1106.79"/>
+<polygon fill="#7c3aed" stroke="#7c3aed" points="2109.5,-1110.22 2118.42,-1104.49 2107.88,-1103.41 2109.5,-1110.22"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-1141.5" font-family="Helvetica,sans-Serif" font-size="8.00">queued exec</text>
+</g>
+<g id="edge35" class="edge">
+<title>TimelockController&#45;&gt;TreasuryLiquidityAllocator</title>
+<path fill="none" stroke="#7c3aed" d="M1991.57,-1426.73C2033.27,-1434.96 2078.25,-1442.46 2120.3,-1446.7 2569.31,-1491.94 3103.24,-1474.32 3364.08,-1461.13"/>
+<polygon fill="#7c3aed" stroke="#7c3aed" points="3364.21,-1464.63 3374.02,-1460.62 3363.85,-1457.64 3364.21,-1464.63"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-1478.24" font-family="Helvetica,sans-Serif" font-size="8.00">queued exec</text>
+</g>
+<g id="node48" class="node">
+<title>TokenAllocation</title>
+<polygon fill="#ffffff" stroke="black" points="2289.5,-1400.7 2289.5,-1436.7 2369.54,-1436.7 2369.54,-1400.7 2289.5,-1400.7"/>
+<text xml:space="preserve" text-anchor="middle" x="2329.52" y="-1416.1" font-family="Helvetica,sans-Serif" font-size="9.00">TokenAllocation</text>
+</g>
+<g id="edge36" class="edge">
+<title>TimelockController&#45;&gt;TokenAllocation</title>
+<path fill="none" stroke="#7c3aed" d="M1993.99,-1398.56C2092.62,-1404.5 2211.53,-1411.66 2277.72,-1415.64"/>
+<polygon fill="#7c3aed" stroke="#7c3aed" points="2277.35,-1419.13 2287.54,-1416.23 2277.77,-1412.14 2277.35,-1419.13"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-1407" font-family="Helvetica,sans-Serif" font-size="8.00">queued exec</text>
+</g>
+<g id="edge66" class="edge">
+<title>AGSFeeMonetization&#45;&gt;GovernanceTreasury</title>
+<path fill="none" stroke="#ea580c" d="M2539.07,-1127.42C2545.02,-1128.21 2550.92,-1128.97 2556.73,-1129.7 2607.87,-1136.13 2741.46,-1129.11 2787.59,-1152.1 2798.17,-1157.38 2796.06,-1164.69 2805.59,-1171.7 2809.65,-1174.69 2813.87,-1177.58 2818.22,-1180.39"/>
+<polygon fill="#ea580c" stroke="#ea580c" points="2816.26,-1183.29 2826.6,-1185.58 2819.94,-1177.34 2816.26,-1183.29"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-1154.5" font-family="Helvetica,sans-Serif" font-size="8.00">distribute S</text>
+</g>
+<g id="edge67" class="edge">
+<title>AGSFeeMonetization&#45;&gt;PrivateYieldFarming</title>
+<path fill="none" stroke="#ea580c" d="M2538.9,-1074.44C2633.22,-1065.26 2741.17,-1054.77 2820.88,-1047.02"/>
+<polygon fill="#ea580c" stroke="#ea580c" points="2820.82,-1050.54 2830.43,-1046.09 2820.14,-1043.57 2820.82,-1050.54"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-1074.62" font-family="Helvetica,sans-Serif" font-size="8.00">distribute S</text>
+</g>
+<g id="edge68" class="edge">
+<title>AGSFeeMonetization&#45;&gt;PrivateStaking</title>
+<path fill="none" stroke="#ea580c" d="M2478.33,-1047.24C2571.24,-1019.59 2694.2,-986.95 2805.59,-970.1 3012.61,-938.79 3256.74,-935.04 3400.35,-936.17"/>
+<polygon fill="#ea580c" stroke="#ea580c" points="3400.25,-939.67 3410.28,-936.25 3400.31,-932.67 3400.25,-939.67"/>
+<text xml:space="preserve" text-anchor="middle" x="2938.26" y="-972.5" font-family="Helvetica,sans-Serif" font-size="8.00">distribute S</text>
+</g>
+<g id="edge69" class="edge">
+<title>AGSFeeMonetization&#45;&gt;DecentralizedPrivacyRewards</title>
+<path fill="none" stroke="#ea580c" d="M2436.12,-1047.25C2474.14,-1025.03 2513.77,-994.91 2538.73,-956.7 2564.3,-917.58 2522.32,-884.72 2556.73,-853.1 2619.35,-795.57 2714.7,-787.29 2794.28,-793.35"/>
+<polygon fill="#ea580c" stroke="#ea580c" points="2793.63,-796.81 2803.9,-794.17 2794.23,-789.84 2793.63,-796.81"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-855.5" font-family="Helvetica,sans-Serif" font-size="8.00">distribute S</text>
+</g>
+<g id="node12" class="node">
+<title>FeeMonetizationGovernanceExtension</title>
+<polygon fill="#fff4d6" stroke="black" points="0,-825.1 0,-900.3 302.91,-900.3 302.91,-825.1 0,-825.1"/>
+<text xml:space="preserve" text-anchor="middle" x="85.55" y="-860" font-family="Helvetica,sans-Serif" font-size="9.00">FeeMonetizationGovernanceExtension</text>
+<polyline fill="none" stroke="black" points="171.09,-825.1 171.09,-900.3"/>
+<text xml:space="preserve" text-anchor="middle" x="237" y="-888.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ submitClaimProposal()</text>
+<polyline fill="none" stroke="black" points="171.09,-881.5 302.91,-881.5"/>
+<text xml:space="preserve" text-anchor="middle" x="237" y="-869.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ syncFeeRecipients()</text>
+<polyline fill="none" stroke="black" points="171.09,-862.7 302.91,-862.7"/>
+<text xml:space="preserve" text-anchor="middle" x="237" y="-850.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ updateGovernanceHooks()</text>
+<polyline fill="none" stroke="black" points="171.09,-843.9 302.91,-843.9"/>
+<text xml:space="preserve" text-anchor="middle" x="237" y="-831.8" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; feeMRegistry: address</text>
+</g>
+<g id="edge70" class="edge">
+<title>FeeMonetizationGovernanceExtension&#45;&gt;PrivateGovernance</title>
+<path fill="none" stroke="#ea580c" d="M303.37,-862.7C331.52,-862.7 360.79,-862.7 388.5,-862.7"/>
+<polygon fill="#ea580c" stroke="#ea580c" points="388.34,-866.2 398.34,-862.7 388.34,-859.2 388.34,-866.2"/>
+<text xml:space="preserve" text-anchor="middle" x="351.6" y="-865.1" font-family="Helvetica,sans-Serif" font-size="8.00">governance hook</text>
+</g>
+<g id="node13" class="node">
+<title>SonicGatewayWrapper</title>
+<polygon fill="#ffe4ff" stroke="black" points="4244.51,-1316.5 4244.51,-1372.9 4561.88,-1372.9 4561.88,-1316.5 4244.51,-1316.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4298.78" y="-1342" font-family="Helvetica,sans-Serif" font-size="9.00">SonicGatewayWrapper</text>
+<polyline fill="none" stroke="black" points="4353.05,-1316.5 4353.05,-1372.9"/>
+<text xml:space="preserve" text-anchor="middle" x="4457.46" y="-1360.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ convertToPrivate(token, amount, commitment)</text>
+<polyline fill="none" stroke="black" points="4353.05,-1354.1 4561.88,-1354.1"/>
+<text xml:space="preserve" text-anchor="middle" x="4457.46" y="-1342" font-family="Helvetica,sans-Serif" font-size="9.00">+ addSupportedToken(token, rate)</text>
+<polyline fill="none" stroke="black" points="4353.05,-1335.3 4561.88,-1335.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4457.46" y="-1323.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ setFeeRecipient(addr)</text>
+</g>
+<g id="edge71" class="edge">
+<title>SonicGatewayWrapper&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#db2777" d="M4244.06,-1346.26C4157.16,-1346.99 4047.44,-1347.7 3949.61,-1347.7 2937.26,-1347.7 2937.26,-1347.7 2937.26,-1347.7 2210.99,-1347.7 2105.3,-1306.94 2026.28,-1233.7 1918.3,-1133.62 1867.24,-964.24 1845.1,-861.61"/>
+<polygon fill="#db2777" stroke="#db2777" points="1848.53,-860.9 1843.05,-851.83 1841.68,-862.34 1848.53,-860.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3223.37" y="-1350.1" font-family="Helvetica,sans-Serif" font-size="8.00">convertToPrivate → shield()</text>
+</g>
+<g id="edge79" class="edge">
+<title>SonicGatewayWrapper&#45;&gt;AGSFeeMonetization</title>
+<path fill="none" stroke="#f97316" d="M4254.93,-1316.02C4053.26,-1277.76 3679.47,-1210.46 3357.8,-1172.7 3113.44,-1144.01 3050.91,-1152.43 2805.59,-1133.7 2722.25,-1127.34 2630.72,-1119.92 2550.44,-1113.28"/>
+<polygon fill="#f97316" stroke="#f97316" points="2550.95,-1109.81 2540.7,-1112.47 2550.38,-1116.79 2550.95,-1109.81"/>
+<text xml:space="preserve" text-anchor="middle" x="3524.49" y="-1217.92" font-family="Helvetica,sans-Serif" font-size="8.00">deliver S</text>
+</g>
+<g id="edge17" class="edge">
+<title>PrivateAMM&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#16a34a" d="M3672.02,-496.73C3678.47,-492.97 3684.88,-489.28 3691.18,-485.7 3727.23,-465.21 3733.41,-452.08 3773.66,-442.1 3924.6,-404.66 3975.06,-395.94 4123.57,-442.1 4215.64,-470.71 4300.82,-545.02 4352.15,-597.22"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="4349.56,-599.58 4359.04,-604.32 4354.58,-594.7 4349.56,-599.58"/>
+<text xml:space="preserve" text-anchor="middle" x="3948.61" y="-444.5" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="edge81" class="edge">
+<title>PrivateAMM&#45;&gt;ProofLibraries</title>
+<path fill="none" stroke="#94a3b8" stroke-dasharray="5,2" d="M3672.24,-575.58C3711.54,-572.6 3754.12,-569.37 3793.79,-566.36"/>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="3793.96,-569.86 3803.66,-565.61 3793.43,-562.88 3793.96,-569.86"/>
+<text xml:space="preserve" text-anchor="middle" x="3723.42" y="-575.97" font-family="Helvetica,sans-Serif" font-size="8.00">zk helpers</text>
+</g>
+<g id="edge18" class="edge">
+<title>PrivateLending&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#16a34a" d="M2757.15,-637.74C2768.11,-644.77 2778.63,-652.77 2787.59,-661.7 2799.42,-673.5 2792.22,-684.68 2805.59,-694.7 2908.72,-772.04 2961.42,-737.73 3088.93,-756.7 3125.6,-762.16 3727.14,-811.41 3755.66,-787.7 3789.37,-759.67 3740.8,-719.74 3773.66,-690.7 3792.07,-674.42 4094.97,-662.26 4273.45,-656.46"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="4273.36,-659.97 4283.24,-656.15 4273.14,-652.97 4273.36,-659.97"/>
+<text xml:space="preserve" text-anchor="middle" x="3524.49" y="-796.45" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="edge82" class="edge">
+<title>PrivateLending&#45;&gt;ProofLibraries</title>
+<path fill="none" stroke="#94a3b8" stroke-dasharray="5,2" d="M2775.74,-637.72C2961.41,-700.4 3362.73,-807.43 3673.18,-690.7 3728.74,-669.81 3721.4,-630.86 3773.66,-602.7 3780.33,-599.11 3787.29,-595.76 3794.43,-592.65"/>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="3795.71,-595.91 3803.61,-588.85 3793.03,-589.44 3795.71,-595.91"/>
+<text xml:space="preserve" text-anchor="middle" x="3223.37" y="-745.19" font-family="Helvetica,sans-Serif" font-size="8.00">zk helpers</text>
+</g>
+<g id="edge19" class="edge">
+<title>PrivateDerivatives&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#16a34a" d="M3636.82,-417C3757.98,-390.3 3956.71,-359.8 4123.57,-397.1 4233.7,-421.72 4321.57,-528.54 4367.41,-596.06"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="4364.29,-597.68 4372.75,-604.05 4370.1,-593.79 4364.29,-597.68"/>
+<text xml:space="preserve" text-anchor="middle" x="3948.61" y="-399.5" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="edge83" class="edge">
+<title>PrivateDerivatives&#45;&gt;ProofLibraries</title>
+<path fill="none" stroke="#94a3b8" stroke-dasharray="5,2" d="M3636.78,-474.32C3649.06,-477.48 3661.39,-480.66 3673.18,-483.7 3712.38,-493.81 3754.73,-504.76 3794.15,-514.96"/>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="3793.16,-518.32 3803.72,-517.43 3794.92,-511.54 3793.16,-518.32"/>
+<text xml:space="preserve" text-anchor="middle" x="3723.42" y="-505.57" font-family="Helvetica,sans-Serif" font-size="8.00">zk helpers</text>
+</g>
+<g id="edge20" class="edge">
+<title>PrivateYieldFarming&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#16a34a" d="M3044.78,-1043.3C3295.26,-1060.33 3919.9,-1096.71 4123.57,-1051.7 4171.98,-1041 4189.12,-1039.19 4224.73,-1004.7 4310.83,-921.31 4362.18,-787.27 4386.03,-710.92"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="4389.33,-712.11 4388.91,-701.53 4382.63,-710.06 4389.33,-712.11"/>
+<text xml:space="preserve" text-anchor="middle" x="3723.42" y="-1075.69" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="edge84" class="edge">
+<title>PrivateYieldFarming&#45;&gt;ProofLibraries</title>
+<path fill="none" stroke="#94a3b8" stroke-dasharray="5,2" d="M3044.85,-996.58C3053.79,-992.49 3062.6,-988.18 3070.93,-983.7 3216.62,-905.31 3221.33,-829.36 3375.8,-770.1 3455.2,-739.64 3694.74,-783.04 3755.66,-723.7 3794.6,-685.76 3737.62,-643.41 3773.66,-602.7 3780.07,-595.45 3787.48,-589.25 3795.54,-583.95"/>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="3797.18,-587.05 3803.98,-578.92 3793.6,-581.04 3797.18,-587.05"/>
+<text xml:space="preserve" text-anchor="middle" x="3524.49" y="-772.5" font-family="Helvetica,sans-Serif" font-size="8.00">zk helpers</text>
+</g>
+<g id="edge40" class="edge">
+<title>PrivateYieldFarming&#45;&gt;TreasuryLiquidityAllocator</title>
+<path fill="none" stroke="#22c55e" d="M3044.58,-1078.39C3059.44,-1084.28 3074.55,-1090.19 3088.93,-1095.7 3207.75,-1141.25 3277.89,-1095.07 3357.8,-1194.1 3394.32,-1239.36 3348.06,-1272.59 3375.8,-1323.7 3384.53,-1339.78 3396.13,-1354.76 3409.01,-1368.4"/>
+<polygon fill="#22c55e" stroke="#22c55e" points="3406.17,-1370.5 3415.67,-1375.19 3411.17,-1365.6 3406.17,-1370.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3223.37" y="-1196.5" font-family="Helvetica,sans-Serif" font-size="8.00">routePenalty()</text>
+</g>
+<g id="node19" class="node">
+<title>PublicLiquidityPool</title>
+<polygon fill="#dcfce7" stroke="black" points="3773.66,-1471.1 3773.66,-1640.3 4123.57,-1640.3 4123.57,-1471.1 3773.66,-1471.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3819.43" y="-1553" font-family="Helvetica,sans-Serif" font-size="9.00">PublicLiquidityPool</text>
+<polyline fill="none" stroke="black" points="3865.2,-1471.1 3865.2,-1640.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1628.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ addLiquidity(ags, quote, minShares, recipient)</text>
+<polyline fill="none" stroke="black" points="3865.2,-1621.5 4123.57,-1621.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1609.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ removeLiquidity(shares, minAGS, minQuote, recipient)</text>
+<polyline fill="none" stroke="black" points="3865.2,-1602.7 4123.57,-1602.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1590.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ swapExactInput(agsToQuote, amountIn, minOut, recipient)</text>
+<polyline fill="none" stroke="black" points="3865.2,-1583.9 4123.57,-1583.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1571.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ quoteSwap(agsToQuote, amountIn)</text>
+<polyline fill="none" stroke="black" points="3865.2,-1565.1 4123.57,-1565.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1553" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; reserveAGS</text>
+<polyline fill="none" stroke="black" points="3865.2,-1546.3 4123.57,-1546.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1534.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; reserveQuote</text>
+<polyline fill="none" stroke="black" points="3865.2,-1527.5 4123.57,-1527.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1515.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; feeBps (0.3%)</text>
+<polyline fill="none" stroke="black" points="3865.2,-1508.7 4123.57,-1508.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1496.6" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; MAX_PRICE_IMPACT_BPS (50%)</text>
+<polyline fill="none" stroke="black" points="3865.2,-1489.9 4123.57,-1489.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3994.39" y="-1477.8" font-family="Helvetica,sans-Serif" font-size="9.00">Verified (15+ rules)</text>
+</g>
+<g id="edge42" class="edge">
+<title>TreasuryLiquidityAllocator&#45;&gt;PublicLiquidityPool</title>
+<path fill="none" stroke="#0ea5e9" d="M3673.43,-1488.15C3702.21,-1495.24 3732.72,-1502.76 3762.53,-1510.1"/>
+<polygon fill="#0ea5e9" stroke="#0ea5e9" points="3761.46,-1513.44 3772.01,-1512.44 3763.14,-1506.64 3761.46,-1513.44"/>
+<text xml:space="preserve" text-anchor="middle" x="3723.42" y="-1509.22" font-family="Helvetica,sans-Serif" font-size="8.00">seedPublicPools()</text>
+</g>
+<g id="node20" class="node">
+<title>PoolPriceValidatorEnhanced</title>
+<polygon fill="#dcfce7" stroke="black" points="4242.73,-1392.1 4242.73,-1561.3 4563.66,-1561.3 4563.66,-1392.1 4242.73,-1392.1"/>
+<text xml:space="preserve" text-anchor="middle" x="4308.02" y="-1474" font-family="Helvetica,sans-Serif" font-size="9.00">PoolPriceValidatorEnhanced</text>
+<polyline fill="none" stroke="black" points="4373.3,-1392.1 4373.3,-1561.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1549.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ configurePool(pool, oracles[], enabled, ...)</text>
+<polyline fill="none" stroke="black" points="4373.3,-1542.5 4563.66,-1542.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1530.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ validatePoolPrice(pool)</text>
+<polyline fill="none" stroke="black" points="4373.3,-1523.7 4563.66,-1523.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1511.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ validateSeedingPrice(pool, ags, quote)</text>
+<polyline fill="none" stroke="black" points="4373.3,-1504.9 4563.66,-1504.9"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1492.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ setValidationEnabled(pool, enabled)</text>
+<polyline fill="none" stroke="black" points="4373.3,-1486.1 4563.66,-1486.1"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1474" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; poolConfigs: mapping</text>
+<polyline fill="none" stroke="black" points="4373.3,-1467.3 4563.66,-1467.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1455.2" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; priceData: mapping</text>
+<polyline fill="none" stroke="black" points="4373.3,-1448.5 4563.66,-1448.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1436.4" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; observations: Observation[]</text>
+<polyline fill="none" stroke="black" points="4373.3,-1429.7 4563.66,-1429.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1417.6" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; flashLoanData: FlashLoanData</text>
+<polyline fill="none" stroke="black" points="4373.3,-1410.9 4563.66,-1410.9"/>
+<text xml:space="preserve" text-anchor="middle" x="4468.48" y="-1398.8" font-family="Helvetica,sans-Serif" font-size="9.00">Verified (20+ rules)</text>
+</g>
+<g id="edge41" class="edge">
+<title>TreasuryLiquidityAllocator&#45;&gt;PoolPriceValidatorEnhanced</title>
+<path fill="none" stroke="#f59e0b" d="M3673.66,-1448.2C3794.74,-1446.21 3970.31,-1445.3 4123.57,-1452.1 4158.37,-1453.64 4195.55,-1456.26 4231.04,-1459.21"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" points="4230.72,-1462.7 4240.98,-1460.06 4231.32,-1455.72 4230.72,-1462.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3948.61" y="-1454.5" font-family="Helvetica,sans-Serif" font-size="8.00">validateSeedingPrice()</text>
+</g>
+<g id="edge45" class="edge">
+<title>PublicLiquidityPool&#45;&gt;SonicGatewayWrapper</title>
+<path fill="none" stroke="#0ea5e9" d="M4099.75,-1470.74C4107.83,-1466.02 4115.81,-1461.32 4123.57,-1456.7 4177.15,-1424.83 4185.19,-1406.68 4242.73,-1382.7 4247.44,-1380.74 4252.27,-1378.86 4257.18,-1377.08"/>
+<polygon fill="#0ea5e9" stroke="#0ea5e9" points="4258.32,-1380.38 4266.62,-1373.8 4256.03,-1373.77 4258.32,-1380.38"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-1446.47" font-family="Helvetica,sans-Serif" font-size="8.00">swap SONIC/AGS</text>
+</g>
+<g id="edge43" class="edge">
+<title>PublicLiquidityPool&#45;&gt;PoolPriceValidatorEnhanced</title>
+<path fill="none" stroke="#f59e0b" d="M4123.86,-1497.8C4129.81,-1496.45 4135.73,-1495.22 4141.57,-1494.1 4170.31,-1488.62 4201.11,-1484.79 4231.11,-1482.14"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" points="4231.39,-1485.63 4241.06,-1481.3 4230.8,-1478.65 4231.39,-1485.63"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-1496.5" font-family="Helvetica,sans-Serif" font-size="8.00">validatePoolPrice()</text>
+</g>
+<g id="node29" class="node">
+<title>AegisPublicPoolRouter</title>
+<polygon fill="#e0f7fa" stroke="black" points="4283.77,-1580.5 4283.77,-1636.9 4522.62,-1636.9 4522.62,-1580.5 4283.77,-1580.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4337.79" y="-1606" font-family="Helvetica,sans-Serif" font-size="9.00">AegisPublicPoolRouter</text>
+<polyline fill="none" stroke="black" points="4391.82,-1580.5 4391.82,-1636.9"/>
+<text xml:space="preserve" text-anchor="middle" x="4457.22" y="-1624.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ bestQuote(...)</text>
+<polyline fill="none" stroke="black" points="4391.82,-1618.1 4522.62,-1618.1"/>
+<text xml:space="preserve" text-anchor="middle" x="4457.22" y="-1606" font-family="Helvetica,sans-Serif" font-size="9.00">+ swapExactInputOnBest(...)</text>
+<polyline fill="none" stroke="black" points="4391.82,-1599.3 4522.62,-1599.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4457.22" y="-1587.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ poolCount()</text>
+</g>
+<g id="edge46" class="edge">
+<title>PublicLiquidityPool&#45;&gt;AegisPublicPoolRouter</title>
+<path fill="none" stroke="#0891b2" d="M4135.24,-1577.44C4181.15,-1582.81 4229.37,-1588.46 4272.01,-1593.45"/>
+<polygon fill="#0891b2" stroke="#0891b2" points="4135.79,-1573.98 4125.45,-1576.29 4134.97,-1580.93 4135.79,-1573.98"/>
+<polygon fill="#0891b2" stroke="#0891b2" points="4271.45,-1596.91 4281.79,-1594.6 4272.27,-1589.96 4271.45,-1596.91"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-1589.35" font-family="Helvetica,sans-Serif" font-size="8.00">router reads pools</text>
+</g>
+<g id="edge44" class="edge">
+<title>PoolPriceValidatorEnhanced&#45;&gt;PublicLiquidityPool</title>
+<path fill="none" stroke="#f59e0b" d="M4242.41,-1504.59C4207.65,-1510.66 4170.61,-1517.12 4134.96,-1523.35"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" points="4134.69,-1519.84 4125.44,-1525.01 4135.89,-1526.74 4134.69,-1519.84"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-1523.33" font-family="Helvetica,sans-Serif" font-size="8.00">getReserves()</text>
+</g>
+<g id="edge21" class="edge">
+<title>PrivateStaking&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#16a34a" d="M3637.12,-981.73C3679.24,-995.84 3728.01,-1009.7 3773.66,-1016.7 3927.38,-1040.29 3971.72,-1050.26 4123.57,-1016.7 4171.98,-1006 4188.38,-1003.41 4224.73,-969.7 4303.53,-896.63 4356.05,-780.4 4382.36,-710.83"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="4385.63,-712.09 4385.83,-701.5 4379.07,-709.65 4385.63,-712.09"/>
+<text xml:space="preserve" text-anchor="middle" x="3948.61" y="-1040.69" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="edge85" class="edge">
+<title>PrivateStaking&#45;&gt;ProofLibraries</title>
+<path fill="none" stroke="#94a3b8" stroke-dasharray="5,2" d="M3583.59,-891.49C3615.3,-865.83 3655.29,-833.59 3691.18,-805.1 3719.67,-782.48 3737.82,-786.4 3755.66,-754.7 3789.02,-695.42 3729.33,-654.3 3773.66,-602.7 3779.97,-595.36 3787.29,-589.08 3795.28,-583.73"/>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="3796.93,-586.83 3803.67,-578.65 3793.3,-580.84 3796.93,-586.83"/>
+<text xml:space="preserve" text-anchor="middle" x="3723.42" y="-807.5" font-family="Helvetica,sans-Serif" font-size="8.00">zk helpers</text>
+</g>
+<g id="edge22" class="edge">
+<title>DecentralizedPrivacyRewards&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#16a34a" d="M3071.18,-819.25C3218.09,-818.68 3462.63,-817.55 3673.18,-815.7 3709.84,-815.38 3727.17,-837.77 3755.66,-814.7 3783.98,-791.76 3746.34,-758.82 3773.66,-734.7 3849.15,-668.04 4125.21,-706.16 4224.73,-690.7 4240.54,-688.24 4257.06,-685.27 4273.39,-682.07"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="4274.04,-685.51 4283.17,-680.13 4272.68,-678.65 4274.04,-685.51"/>
+<text xml:space="preserve" text-anchor="middle" x="3723.42" y="-827.55" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="edge23" class="edge">
+<title>DecentralizedInsurance&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#16a34a" d="M2453.73,-1247.01C2549.44,-1261.29 2685.63,-1280.03 2805.59,-1290.7 2990.29,-1307.13 3036.94,-1309.7 3222.37,-1309.7 3222.37,-1309.7 3222.37,-1309.7 3949.61,-1309.7 4239.07,-1309.7 4357.54,-871.86 4391.29,-711.04"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="4394.68,-711.93 4393.27,-701.43 4387.83,-710.52 4394.68,-711.93"/>
+<text xml:space="preserve" text-anchor="middle" x="3524.49" y="-1312.1" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="edge24" class="edge">
+<title>AegisCrowdShield&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#16a34a" d="M2527.4,-180.63C2646.02,-170.74 2800.17,-160.7 2937.26,-160.7 2937.26,-160.7 2937.26,-160.7 3949.61,-160.7 4073.97,-160.7 4133.51,-127.18 4224.73,-211.7 4336.89,-315.62 4379.65,-500.11 4394.72,-594.11"/>
+<polygon fill="#16a34a" stroke="#16a34a" points="4391.25,-594.55 4396.24,-603.89 4398.17,-593.48 4391.25,-594.55"/>
+<text xml:space="preserve" text-anchor="middle" x="3524.49" y="-163.1" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="node25" class="node">
+<title>PrivateAnalytics</title>
+<polygon fill="#e0f2fe" stroke="black" points="3843.72,-75.5 3843.72,-131.9 4053.51,-131.9 4053.51,-75.5 3843.72,-75.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3883.73" y="-101" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateAnalytics</text>
+<polyline fill="none" stroke="black" points="3923.74,-75.5 3923.74,-131.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3988.63" y="-119.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ recordMetric(proof, metric)</text>
+<polyline fill="none" stroke="black" points="3923.74,-113.1 4053.51,-113.1"/>
+<text xml:space="preserve" text-anchor="middle" x="3988.63" y="-101" font-family="Helvetica,sans-Serif" font-size="9.00">+ snapshotEpoch(epoch)</text>
+<polyline fill="none" stroke="black" points="3923.74,-94.3 4053.51,-94.3"/>
+<text xml:space="preserve" text-anchor="middle" x="3988.63" y="-82.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ publishReport(id)</text>
+</g>
+<g id="edge73" class="edge">
+<title>PrivateAnalytics&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#0ea5e9" d="M4053.93,-91.3C4110.21,-90.29 4177.59,-98.98 4224.73,-137.1 4366.24,-251.55 4395.29,-484.87 4400.99,-593.99"/>
+<polygon fill="#0ea5e9" stroke="#0ea5e9" points="4397.49,-594.07 4401.45,-603.9 4404.48,-593.74 4397.49,-594.07"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-139.5" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="node26" class="node">
+<title>OffchainMetricsClients</title>
+<polygon fill="#f1f5f9" stroke="black" points="3418.85,-84.9 3418.85,-122.5 3630.13,-122.5 3630.13,-84.9 3418.85,-84.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3471.86" y="-101" font-family="Helvetica,sans-Serif" font-size="9.00">OffchainMetricsClients</text>
+<polyline fill="none" stroke="black" points="3524.88,-84.9 3524.88,-122.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3577.5" y="-110.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ submitMetric(metric)</text>
+<polyline fill="none" stroke="black" points="3524.88,-103.7 3630.13,-103.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3577.5" y="-91.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ batchProofs()</text>
+</g>
+<g id="edge72" class="edge">
+<title>OffchainMetricsClients&#45;&gt;PrivateAnalytics</title>
+<path fill="none" stroke="#0ea5e9" stroke-dasharray="5,2" d="M3630.38,-103.7C3691.65,-103.7 3769.06,-103.7 3832.08,-103.7"/>
+<polygon fill="#0ea5e9" stroke="#0ea5e9" points="3831.75,-107.2 3841.75,-103.7 3831.75,-100.2 3831.75,-107.2"/>
+<text xml:space="preserve" text-anchor="middle" x="3723.42" y="-106.1" font-family="Helvetica,sans-Serif" font-size="8.00">submitMetric()</text>
+</g>
+<g id="edge76" class="edge">
+<title>OnChainPrivacyLeaderboard&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#0ea5e9" d="M3357.91,-308.55C3597.09,-303.63 4086.52,-305.71 4224.73,-398.7 4297.15,-447.43 4349.06,-536.42 4377.36,-595.07"/>
+<polygon fill="#0ea5e9" stroke="#0ea5e9" points="4374.11,-596.38 4381.56,-603.92 4380.44,-593.39 4374.11,-596.38"/>
+<text xml:space="preserve" text-anchor="middle" x="3723.42" y="-315.04" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="node28" class="node">
+<title>HyperOptimizedAggregator</title>
+<polygon fill="#e0f2fe" stroke="black" points="3834.44,-0.5 3834.44,-56.9 4062.79,-56.9 4062.79,-0.5 3834.44,-0.5"/>
+<text xml:space="preserve" text-anchor="middle" x="3896.97" y="-26" font-family="Helvetica,sans-Serif" font-size="9.00">HyperOptimizedAggregator</text>
+<polyline fill="none" stroke="black" points="3959.49,-0.5 3959.49,-56.9"/>
+<text xml:space="preserve" text-anchor="middle" x="4011.14" y="-44.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ enqueueJob(batch)</text>
+<polyline fill="none" stroke="black" points="3959.49,-38.1 4062.79,-38.1"/>
+<text xml:space="preserve" text-anchor="middle" x="4011.14" y="-26" font-family="Helvetica,sans-Serif" font-size="9.00">+ processJob(jobId)</text>
+<polyline fill="none" stroke="black" points="3959.49,-19.3 4062.79,-19.3"/>
+<text xml:space="preserve" text-anchor="middle" x="4011.14" y="-7.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ publishResult(jobId)</text>
+</g>
+<g id="edge74" class="edge">
+<title>HyperOptimizedAggregator&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#0ea5e9" d="M4062.98,-26.76C4117.93,-31.64 4181.26,-46.69 4224.73,-86.1 4373.5,-220.98 4398.61,-478.69 4402.12,-594.18"/>
+<polygon fill="#0ea5e9" stroke="#0ea5e9" points="4398.62,-594.14 4402.37,-604.05 4405.62,-593.97 4398.62,-594.14"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-88.5" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof(..)</text>
+</g>
+<g id="edge47" class="edge">
+<title>AegisPublicPoolRouter&#45;&gt;PublicLiquidityPool</title>
+<path fill="none" stroke="#0891b2" d="M4283.54,-1581.37C4269.74,-1577.91 4255.9,-1574.31 4242.73,-1570.7 4234.65,-1568.48 4232.99,-1566.5 4224.73,-1565.1 4196.01,-1560.23 4165.36,-1557.15 4135.34,-1555.28"/>
+<polygon fill="#0891b2" stroke="#0891b2" points="4135.56,-1551.78 4125.38,-1554.71 4135.16,-1558.77 4135.56,-1551.78"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-1567.5" font-family="Helvetica,sans-Serif" font-size="8.00">swapExactInputOnBest</text>
+</g>
+<g id="node33" class="node">
+<title>DaoDynamicRevenueRouter</title>
+<polygon fill="#fff8e1" stroke="black" points="1204.35,-1076.5 1204.35,-1132.9 1479.95,-1132.9 1479.95,-1076.5 1204.35,-1076.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1269.62" y="-1102" font-family="Helvetica,sans-Serif" font-size="9.00">DaoDynamicRevenueRouter</text>
+<polyline fill="none" stroke="black" points="1334.9,-1076.5 1334.9,-1132.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1407.43" y="-1120.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ payAndRoute(...)</text>
+<polyline fill="none" stroke="black" points="1334.9,-1114.1 1479.95,-1114.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1407.43" y="-1102" font-family="Helvetica,sans-Serif" font-size="9.00">+ payAndRouteWithPermit(...)</text>
+<polyline fill="none" stroke="black" points="1334.9,-1095.3 1479.95,-1095.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1407.43" y="-1083.2" font-family="Helvetica,sans-Serif" font-size="9.00">DAO / insurance / flywheel sinks</text>
+</g>
+<g id="edge51" class="edge">
+<title>DaoDynamicRevenueRouter&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#f59e0b" stroke-dasharray="5,2" d="M1405.07,-1076.13C1438.14,-1060.04 1479.09,-1038.79 1513.84,-1016.7 1589.73,-968.47 1669.96,-906.48 1730.36,-857.32"/>
+<polygon fill="#f59e0b" stroke="#f59e0b" points="1732.42,-860.15 1737.95,-851.12 1727.99,-854.73 1732.42,-860.15"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-1001.55" font-family="Helvetica,sans-Serif" font-size="8.00">payment token</text>
+</g>
+<g id="edge52" class="edge">
+<title>DaoDynamicRevenueRouter&#45;&gt;GovernanceTreasury</title>
+<path fill="none" stroke="#ea580c" d="M1480.44,-1113.54C1783.61,-1133.18 2487.6,-1179.53 2538.73,-1189.7 2547.01,-1191.35 2548.49,-1193.94 2556.73,-1195.7 2636.55,-1212.77 2727.46,-1222.2 2800.41,-1227.41"/>
+<polygon fill="#ea580c" stroke="#ea580c" points="2799.77,-1230.87 2809.99,-1228.07 2800.25,-1223.89 2799.77,-1230.87"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-1156.57" font-family="Helvetica,sans-Serif" font-size="8.00">sink split</text>
+</g>
+<g id="node34" class="node">
+<title>LiquidityMiningGauge</title>
+<polygon fill="#e8f5e9" stroke="black" points="1170.46,-1156.7 1170.46,-1250.7 1513.84,-1250.7 1513.84,-1156.7 1170.46,-1156.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1221.73" y="-1201" font-family="Helvetica,sans-Serif" font-size="9.00">LiquidityMiningGauge</text>
+<polyline fill="none" stroke="black" points="1273.01,-1156.7 1273.01,-1250.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1393.43" y="-1238.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ stake(amount) / stakeFor(user, amount)</text>
+<polyline fill="none" stroke="black" points="1273.01,-1231.9 1513.84,-1231.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1393.43" y="-1219.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ getReward() / getRewardFor(user)</text>
+<polyline fill="none" stroke="black" points="1273.01,-1213.1 1513.84,-1213.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1393.43" y="-1201" font-family="Helvetica,sans-Serif" font-size="9.00">+ withdrawFor(user, amount)</text>
+<polyline fill="none" stroke="black" points="1273.01,-1194.3 1513.84,-1194.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1393.43" y="-1182.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ notifyRewardAmount(reward, duration)</text>
+<polyline fill="none" stroke="black" points="1273.01,-1175.5 1513.84,-1175.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1393.43" y="-1163.4" font-family="Helvetica,sans-Serif" font-size="9.00">per&#45;pool (USDC + SONIC LP) · community brings quote</text>
+</g>
+<g id="edge53" class="edge">
+<title>LiquidityMiningGauge&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#22c55e" d="M1490.72,-1156.37C1498.74,-1152.14 1506.51,-1147.59 1513.84,-1142.7 1625.72,-1068.06 1720.56,-942.87 1775.92,-859.54"/>
+<polygon fill="#22c55e" stroke="#22c55e" points="1778.73,-861.64 1781.31,-851.36 1772.89,-857.78 1778.73,-861.64"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-1139.78" font-family="Helvetica,sans-Serif" font-size="8.00">AGS rewards</text>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-1130.18" font-family="Helvetica,sans-Serif" font-size="8.00">(authorized gauge)</text>
+</g>
+<g id="edge54" class="edge">
+<title>LiquidityMiningGauge&#45;&gt;PublicLiquidityPool</title>
+<path fill="none" stroke="#22c55e" d="M1375.89,-1251.17C1446.45,-1347.25 1623.15,-1555.7 1828.09,-1555.7 1828.09,-1555.7 1828.09,-1555.7 3525.49,-1555.7 3602.95,-1555.7 3688.41,-1555.7 3762.06,-1555.7"/>
+<polygon fill="#22c55e" stroke="#22c55e" points="3761.79,-1559.2 3771.79,-1555.7 3761.79,-1552.2 3761.79,-1559.2"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-1558.1" font-family="Helvetica,sans-Serif" font-size="8.00">stake LP ERC20</text>
+</g>
+<g id="node35" class="node">
+<title>AegisExecutionRelay</title>
+<polygon fill="#ecfdf5" stroke="black" points="732.96,-1060.5 732.96,-1116.9 1034.59,-1116.9 1034.59,-1060.5 732.96,-1060.5"/>
+<text xml:space="preserve" text-anchor="middle" x="783.48" y="-1086" font-family="Helvetica,sans-Serif" font-size="9.00">AegisExecutionRelay</text>
+<polyline fill="none" stroke="black" points="834.01,-1060.5 834.01,-1116.9"/>
+<text xml:space="preserve" text-anchor="middle" x="934.3" y="-1104.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ forwardCall(target, data, sig)</text>
+<polyline fill="none" stroke="black" points="834.01,-1098.1 1034.59,-1098.1"/>
+<text xml:space="preserve" text-anchor="middle" x="934.3" y="-1086" font-family="Helvetica,sans-Serif" font-size="9.00">allowlisted selectors only</text>
+<polyline fill="none" stroke="black" points="834.01,-1079.3 1034.59,-1079.3"/>
+<text xml:space="preserve" text-anchor="middle" x="934.3" y="-1067.2" font-family="Helvetica,sans-Serif" font-size="9.00">stakeFor · getRewardFor · provideLiquidity …</text>
+</g>
+<g id="edge57" class="edge">
+<title>AegisExecutionRelay&#45;&gt;PrivateLending</title>
+<path fill="none" stroke="#059669" d="M927.87,-1060.14C965.69,-1032.55 1018.77,-987.16 1045.98,-933.7 1072.64,-881.32 1046.71,-858.88 1063.98,-802.7 1095.31,-700.77 1081.33,-646.24 1170.46,-587.7 1607.77,-300.44 2282.45,-471.24 2552.99,-558.22"/>
+<polygon fill="#059669" stroke="#059669" points="2551.58,-561.45 2562.18,-561.2 2553.74,-554.79 2551.58,-561.45"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-450.73" font-family="Helvetica,sans-Serif" font-size="8.00">provideLiquidity / repayLoan</text>
+</g>
+<g id="edge56" class="edge">
+<title>AegisExecutionRelay&#45;&gt;PrivateStaking</title>
+<path fill="none" stroke="#059669" d="M1034.86,-1076.63C1078.57,-1073.26 1126.41,-1069.7 1170.46,-1066.7 1584.37,-1038.55 1688.77,-1045.06 2102.3,-1011.7 2121.88,-1010.12 2785.99,-940.98 2805.59,-939.7 2931.3,-931.5 2962.96,-933.48 3088.93,-931.7 3208.42,-930.01 3238.33,-929.18 3357.8,-931.7 3371.54,-931.99 3385.92,-932.42 3400.22,-932.92"/>
+<polygon fill="#059669" stroke="#059669" points="3400.03,-936.41 3410.15,-933.28 3400.28,-929.42 3400.03,-936.41"/>
+<text xml:space="preserve" text-anchor="middle" x="2064.29" y="-1019.85" font-family="Helvetica,sans-Serif" font-size="8.00">stake / claimRewards</text>
+</g>
+<g id="edge58" class="edge">
+<title>AegisExecutionRelay&#45;&gt;DecentralizedInsurance</title>
+<path fill="none" stroke="#059669" d="M917.97,-1117.12C968.49,-1158.28 1069.49,-1232.65 1170.46,-1260.7 1359.24,-1313.14 1931.41,-1266.65 2194.08,-1241.44"/>
+<polygon fill="#059669" stroke="#059669" points="2194.08,-1244.95 2203.7,-1240.51 2193.41,-1237.98 2194.08,-1244.95"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-1286.14" font-family="Helvetica,sans-Serif" font-size="8.00">createPolicy / fundPool</text>
+</g>
+<g id="edge55" class="edge">
+<title>AegisExecutionRelay&#45;&gt;LiquidityMiningGauge</title>
+<path fill="none" stroke="#059669" d="M998.47,-1117.35C1047,-1129.58 1104.86,-1144.16 1159.09,-1157.82"/>
+<polygon fill="#059669" stroke="#059669" points="1158.22,-1161.21 1168.77,-1160.26 1159.93,-1154.43 1158.22,-1161.21"/>
+<text xml:space="preserve" text-anchor="middle" x="1108.22" y="-1155.49" font-family="Helvetica,sans-Serif" font-size="8.00">stakeFor / getRewardFor</text>
+</g>
+<g id="node36" class="node">
+<title>TreasuryBondAuction</title>
+<polygon fill="#e8f5e9" stroke="black" points="1248.11,-690.9 1248.11,-728.5 1436.19,-728.5 1436.19,-690.9 1248.11,-690.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1299.38" y="-707" font-family="Helvetica,sans-Serif" font-size="9.00">TreasuryBondAuction</text>
+<polyline fill="none" stroke="black" points="1350.66,-690.9 1350.66,-728.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1393.42" y="-716.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ purchase(...)</text>
+<polyline fill="none" stroke="black" points="1350.66,-709.7 1436.19,-709.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1393.42" y="-697.6" font-family="Helvetica,sans-Serif" font-size="9.00">AGS Dutch notes</text>
+</g>
+<g id="edge59" class="edge">
+<title>TreasuryBondAuction&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#22c55e" d="M1436.64,-718.4C1493.25,-724.03 1566.86,-732 1631.91,-741.1 1634,-741.39 1636.1,-741.69 1638.22,-741.99"/>
+<polygon fill="#22c55e" stroke="#22c55e" points="1637.7,-745.45 1648.1,-743.43 1638.71,-738.53 1637.7,-745.45"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-743.5" font-family="Helvetica,sans-Serif" font-size="8.00">AGS / quote</text>
+</g>
+<g id="node37" class="node">
+<title>MessagingAdapterAllowlist</title>
+<polygon fill="#ede7f6" stroke="black" points="721.57,-360.5 721.57,-416.9 1045.98,-416.9 1045.98,-360.5 721.57,-360.5"/>
+<text xml:space="preserve" text-anchor="middle" x="783.34" y="-386" font-family="Helvetica,sans-Serif" font-size="9.00">MessagingAdapterAllowlist</text>
+<polyline fill="none" stroke="black" points="845.12,-360.5 845.12,-416.9"/>
+<text xml:space="preserve" text-anchor="middle" x="945.55" y="-404.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ setMessagingAdapterAllowed(adapter, bool)</text>
+<polyline fill="none" stroke="black" points="845.12,-398.1 1045.98,-398.1"/>
+<text xml:space="preserve" text-anchor="middle" x="945.55" y="-386" font-family="Helvetica,sans-Serif" font-size="9.00">+ isMessagingAdapterAllowed(addr)</text>
+<polyline fill="none" stroke="black" points="845.12,-379.3 1045.98,-379.3"/>
+<text xml:space="preserve" text-anchor="middle" x="945.55" y="-367.2" font-family="Helvetica,sans-Serif" font-size="9.00">gov / timelock gated</text>
+</g>
+<g id="node41" class="node">
+<title>CrossChainBridge</title>
+<polygon fill="#ffedd5" stroke="black" points="1225.23,-351.1 1225.23,-426.3 1459.07,-426.3 1459.07,-351.1 1225.23,-351.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1284.5" y="-386" font-family="Helvetica,sans-Serif" font-size="9.00">CrossChainPrivacyBridge</text>
+<polyline fill="none" stroke="black" points="1343.77,-351.1 1343.77,-426.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1401.42" y="-414.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ bridgeOut(proof, dest)</text>
+<polyline fill="none" stroke="black" points="1343.77,-407.5 1459.07,-407.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1401.42" y="-395.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ bridgeIn(proof, src)</text>
+<polyline fill="none" stroke="black" points="1343.77,-388.7 1459.07,-388.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1401.42" y="-376.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ registerValidator(node)</text>
+<polyline fill="none" stroke="black" points="1343.77,-369.9 1459.07,-369.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1401.42" y="-357.8" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; validatorSet: mapping</text>
+</g>
+<g id="edge64" class="edge">
+<title>MessagingAdapterAllowlist&#45;&gt;CrossChainBridge</title>
+<path fill="none" stroke="#7c3aed" stroke-dasharray="5,2" d="M1046.32,-388.7C1101.26,-388.7 1161.86,-388.7 1213.75,-388.7"/>
+<polygon fill="#7c3aed" stroke="#7c3aed" points="1213.51,-392.2 1223.51,-388.7 1213.51,-385.2 1213.51,-392.2"/>
+<text xml:space="preserve" text-anchor="middle" x="1108.22" y="-391.1" font-family="Helvetica,sans-Serif" font-size="8.00">future adapter policy</text>
+</g>
+<g id="node38" class="node">
+<title>PrivacyEntryRouter</title>
+<polygon fill="#ecfdf5" stroke="black" points="1187.96,-597.1 1187.96,-672.3 1496.34,-672.3 1496.34,-597.1 1187.96,-597.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1234.73" y="-632" font-family="Helvetica,sans-Serif" font-size="9.00">PrivacyEntryRouter</text>
+<polyline fill="none" stroke="black" points="1281.49,-597.1 1281.49,-672.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1388.91" y="-660.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ relayShield(proof, …, sig)</text>
+<polyline fill="none" stroke="black" points="1281.49,-653.5 1496.34,-653.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1388.91" y="-641.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ relayUnshield(proof, …, sig)</text>
+<polyline fill="none" stroke="black" points="1281.49,-634.7 1496.34,-634.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1388.91" y="-622.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ relayShieldedTransfer(…, authorizedSigner, sig)</text>
+<polyline fill="none" stroke="black" points="1281.49,-615.9 1496.34,-615.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1388.91" y="-603.8" font-family="Helvetica,sans-Serif" font-size="9.00">EIP&#45;712 nonces + optional S relay fee</text>
+</g>
+<g id="edge60" class="edge">
+<title>PrivacyEntryRouter&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#059669" d="M1481.51,-672.71C1492.46,-675.74 1503.33,-678.77 1513.84,-681.7 1566.37,-696.36 1579.58,-699.75 1631.91,-715.1 1634.18,-715.77 1636.46,-716.44 1638.76,-717.11"/>
+<polygon fill="#059669" stroke="#059669" points="1637.54,-720.4 1648.12,-719.88 1639.52,-713.69 1637.54,-720.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-717.5" font-family="Helvetica,sans-Serif" font-size="8.00">relay → token entry</text>
+</g>
+<g id="node39" class="node">
+<title>AutomatedDutchAuction</title>
+<polygon fill="#fff9c4" stroke="black" points="1180.7,-894.3 1180.7,-1007.1 1503.6,-1007.1 1503.6,-894.3 1180.7,-894.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1237.23" y="-948" font-family="Helvetica,sans-Serif" font-size="9.00">AutomatedDutchAuction</text>
+<polyline fill="none" stroke="black" points="1293.76,-894.3 1293.76,-1007.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1398.68" y="-995" font-family="Helvetica,sans-Serif" font-size="9.00">+ purchaseTokens(ZK proof, …) native S</text>
+<polyline fill="none" stroke="black" points="1293.76,-988.3 1503.6,-988.3"/>
+<text xml:space="preserve" text-anchor="middle" x="1398.68" y="-976.2" font-family="Helvetica,sans-Serif" font-size="9.00">+ purchaseTokensLegacy()</text>
+<polyline fill="none" stroke="black" points="1293.76,-969.5 1503.6,-969.5"/>
+<text xml:space="preserve" text-anchor="middle" x="1398.68" y="-957.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ purchaseTokensLegacyWithErc20() TGE pegs</text>
+<polyline fill="none" stroke="black" points="1293.76,-950.7 1503.6,-950.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1398.68" y="-938.6" font-family="Helvetica,sans-Serif" font-size="9.00">+ claim… (deferred)</text>
+<polyline fill="none" stroke="black" points="1293.76,-931.9 1503.6,-931.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1398.68" y="-919.8" font-family="Helvetica,sans-Serif" font-size="9.00">+ getCurrentPrice() linear Dutch</text>
+<polyline fill="none" stroke="black" points="1293.76,-913.1 1503.6,-913.1"/>
+<text xml:space="preserve" text-anchor="middle" x="1398.68" y="-901" font-family="Helvetica,sans-Serif" font-size="9.00">VerifierFactory: auction + auction&#45;claim</text>
+</g>
+<g id="edge63" class="edge">
+<title>AutomatedDutchAuction&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#0d9488" d="M1499.93,-893.8C1544.21,-877.73 1592.88,-860.07 1638.85,-843.38"/>
+<polygon fill="#0d9488" stroke="#0d9488" points="1639.91,-846.72 1648.12,-840.02 1637.53,-840.14 1639.91,-846.72"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-880.86" font-family="Helvetica,sans-Serif" font-size="8.00">AGS transfers</text>
+</g>
+<g id="edge62" class="edge">
+<title>AutomatedDutchAuction&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#ca8a04" d="M1503.85,-928.18C1662.23,-912.81 1908.02,-907.52 2102.3,-986.7 2112.21,-990.74 2110.47,-998.47 2120.3,-1002.7 2291.77,-1076.46 2377.27,-945.06 2538.73,-1038.7 2550.89,-1045.75 2544.67,-1057.49 2556.73,-1064.7 2652.27,-1121.79 2694.72,-1082.88 2805.59,-1092.7 2990.49,-1109.08 3036.74,-1119.7 3222.37,-1119.7 3222.37,-1119.7 3222.37,-1119.7 3949.61,-1119.7 4076.95,-1119.7 4131.19,-1126.1 4224.73,-1039.7 4322.32,-949.56 4370.35,-795.22 4390.31,-711.27"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="4393.7,-712.16 4392.55,-701.63 4386.88,-710.58 4393.7,-712.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2938.26" y="-1118.61" font-family="Helvetica,sans-Serif" font-size="8.00">auction + claim verify</text>
+</g>
+<g id="node40" class="node">
+<title>TokenDistributionSale</title>
+<polygon fill="#fff9c4" stroke="black" points="3839.7,-969.9 3839.7,-1007.5 4057.53,-1007.5 4057.53,-969.9 3839.7,-969.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3891.72" y="-986" font-family="Helvetica,sans-Serif" font-size="9.00">TokenDistributionSale</text>
+<polyline fill="none" stroke="black" points="3943.74,-969.9 3943.74,-1007.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4000.64" y="-995.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ purchaseWithProof(...)</text>
+<polyline fill="none" stroke="black" points="3943.74,-988.7 4057.53,-988.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4000.64" y="-976.6" font-family="Helvetica,sans-Serif" font-size="9.00">ZK sale consumer</text>
+</g>
+<g id="edge61" class="edge">
+<title>TokenDistributionSale&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#ca8a04" d="M4057.78,-979.25C4113.17,-969.47 4178.49,-949.67 4224.73,-909.7 4290.52,-852.84 4343.52,-766.36 4373.94,-709.69"/>
+<polygon fill="#ca8a04" stroke="#ca8a04" points="4376.88,-711.63 4378.47,-701.15 4370.69,-708.35 4376.88,-711.63"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-958.16" font-family="Helvetica,sans-Serif" font-size="8.00">verifyProof</text>
+</g>
+<g id="edge77" class="edge">
+<title>CrossChainBridge&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#d946ef" d="M1376.17,-426.56C1412.29,-466.87 1472.91,-531.38 1531.84,-579.7 1581.37,-620.31 1639.57,-660.12 1691.21,-693.07"/>
+<polygon fill="#d946ef" stroke="#d946ef" points="1689.17,-695.92 1699.49,-698.33 1692.92,-690.01 1689.17,-695.92"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.88" y="-651.97" font-family="Helvetica,sans-Serif" font-size="8.00">mint/burn</text>
+</g>
+<g id="edge78" class="edge">
+<title>CrossChainBridge&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#d946ef" d="M1459.49,-379.19C1739.7,-356.82 2474.33,-301.34 3088.93,-282.7 3208.37,-279.08 3238.32,-280.59 3357.8,-282.7 3698.3,-288.7 3793.37,-226.38 4123.57,-309.7 4172.2,-321.97 4187.78,-325.79 4224.73,-359.7 4297.67,-426.65 4350.79,-530.44 4379.03,-594.84"/>
+<polygon fill="#d946ef" stroke="#d946ef" points="4375.73,-596.03 4382.91,-603.82 4382.16,-593.25 4375.73,-596.03"/>
+<text xml:space="preserve" text-anchor="middle" x="2938.26" y="-295.46" font-family="Helvetica,sans-Serif" font-size="8.00">bridge proofs</text>
+</g>
+<g id="edge86" class="edge">
+<title>CrossChainBridge&#45;&gt;ProofLibraries</title>
+<path fill="none" stroke="#94a3b8" stroke-dasharray="5,2" d="M1459.26,-388.7C1557.5,-388.7 1702.02,-388.7 1828.09,-388.7 1828.09,-388.7 1828.09,-388.7 3224.37,-388.7 3424.02,-388.7 3489.28,-329.97 3673.18,-407.7 3719.65,-427.34 3721.28,-448.77 3755.66,-485.7 3764.26,-494.95 3763.05,-500.84 3773.66,-507.7 3780.43,-512.08 3787.6,-516.06 3795.02,-519.67"/>
+<polygon fill="#94a3b8" stroke="#94a3b8" points="3793.36,-522.76 3803.91,-523.73 3796.27,-516.39 3793.36,-522.76"/>
+<text xml:space="preserve" text-anchor="middle" x="2672.16" y="-391.1" font-family="Helvetica,sans-Serif" font-size="8.00">zk helpers</text>
+</g>
+<g id="node42" class="node">
+<title>GovernanceVerifierWrapper</title>
+<polygon fill="#f5f3ff" stroke="black" points="3841.83,-912.9 3841.83,-950.5 4055.4,-950.5 4055.4,-912.9 3841.83,-912.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3905.85" y="-929" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceVerifierWrapper</text>
+<polyline fill="none" stroke="black" points="3969.88,-912.9 3969.88,-950.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4012.64" y="-938.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ verify(proof)</text>
+<polyline fill="none" stroke="black" points="3969.88,-931.7 4055.4,-931.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4012.64" y="-919.6" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; verifier: address</text>
+</g>
+<g id="edge3" class="edge">
+<title>GovernanceVerifierWrapper&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M4055.89,-919.92C4110.74,-909.48 4176.15,-889.79 4224.73,-852.7 4278.64,-811.54 4328.82,-752.22 4361.97,-708.87"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="4364.62,-711.17 4367.86,-701.08 4359.04,-706.94 4364.62,-711.17"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-898.67" font-family="Helvetica,sans-Serif" font-size="8.00">uses</text>
+</g>
+<g id="node43" class="node">
+<title>PrivacyVerifierWrapper</title>
+<polygon fill="#f5f3ff" stroke="black" points="3851.59,-855.9 3851.59,-893.5 4045.64,-893.5 4045.64,-855.9 3851.59,-855.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3905.85" y="-872" font-family="Helvetica,sans-Serif" font-size="9.00">PrivacyVerifierWrapper</text>
+<polyline fill="none" stroke="black" points="3960.12,-855.9 3960.12,-893.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4002.88" y="-881.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ verify(proof)</text>
+<polyline fill="none" stroke="black" points="3960.12,-874.7 4045.64,-874.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4002.88" y="-862.6" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; verifier: address</text>
+</g>
+<g id="edge4" class="edge">
+<title>PrivacyVerifierWrapper&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M4045.95,-863.39C4071.5,-859.11 4098.86,-853.35 4123.57,-845.7 4170.93,-831.05 4182.77,-825.1 4224.73,-798.7 4266.91,-772.16 4310.18,-736.76 4343.43,-707.46"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="4345.38,-710.41 4350.53,-701.16 4340.73,-705.18 4345.38,-710.41"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-841.62" font-family="Helvetica,sans-Serif" font-size="8.00">uses</text>
+</g>
+<g id="node44" class="node">
+<title>BridgeVerifierWrapper</title>
+<polygon fill="#f5f3ff" stroke="black" points="3853.34,-798.9 3853.34,-836.5 4043.89,-836.5 4043.89,-798.9 3853.34,-798.9"/>
+<text xml:space="preserve" text-anchor="middle" x="3905.85" y="-815" font-family="Helvetica,sans-Serif" font-size="9.00">BridgeVerifierWrapper</text>
+<polyline fill="none" stroke="black" points="3958.37,-798.9 3958.37,-836.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4001.13" y="-824.4" font-family="Helvetica,sans-Serif" font-size="9.00">+ verify(proof)</text>
+<polyline fill="none" stroke="black" points="3958.37,-817.7 4043.89,-817.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4001.13" y="-805.6" font-family="Helvetica,sans-Serif" font-size="9.00">&#45; verifier: address</text>
+</g>
+<g id="edge5" class="edge">
+<title>BridgeVerifierWrapper&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M4043.97,-804.94C4069.91,-800.77 4097.95,-795.66 4123.57,-789.7 4169.37,-779.05 4181.75,-777.78 4224.73,-758.7 4257.88,-743.98 4292.51,-724.36 4322.29,-706.01"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="4323.86,-709.16 4330.5,-700.9 4320.16,-703.21 4323.86,-709.16"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-787.6" font-family="Helvetica,sans-Serif" font-size="8.00">uses</text>
+</g>
+<g id="node45" class="node">
+<title>MintOptimizedVerifierWrapper</title>
+<polygon fill="#f5f3ff" stroke="black" points="3844.46,-743.7 3844.46,-779.7 4052.76,-779.7 4052.76,-743.7 3844.46,-743.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3912.73" y="-759.1" font-family="Helvetica,sans-Serif" font-size="9.00">MintOptimizedVerifierWrapper</text>
+<polyline fill="none" stroke="black" points="3981,-743.9 3981,-779.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4016.88" y="-759.1" font-family="Helvetica,sans-Serif" font-size="9.00">+ verify(proof)</text>
+</g>
+<g id="edge6" class="edge">
+<title>MintOptimizedVerifierWrapper&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M4053.17,-756.29C4105.3,-751.8 4169.09,-743.62 4224.73,-728.7 4248.03,-722.45 4272.26,-713.71 4295.05,-704.37"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="4296.13,-707.71 4304.01,-700.63 4293.44,-701.25 4296.13,-707.71"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-748" font-family="Helvetica,sans-Serif" font-size="8.00">uses</text>
+</g>
+<g id="node46" class="node">
+<title>TransferOptimizedVerifierWrapper</title>
+<polygon fill="#f5f3ff" stroke="black" points="3836.21,-611.7 3836.21,-647.7 4061.02,-647.7 4061.02,-611.7 3836.21,-611.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3912.73" y="-627.1" font-family="Helvetica,sans-Serif" font-size="9.00">TransferOptimizedVerifierWrapper</text>
+<polyline fill="none" stroke="black" points="3989.25,-611.9 3989.25,-647.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4025.13" y="-627.1" font-family="Helvetica,sans-Serif" font-size="9.00">+ verify(proof)</text>
+</g>
+<g id="edge7" class="edge">
+<title>TransferOptimizedVerifierWrapper&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M4061.49,-635.39C4125.7,-638.65 4206.59,-642.76 4273.44,-646.16"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="4273.22,-649.65 4283.38,-646.66 4273.57,-642.66 4273.22,-649.65"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-645.66" font-family="Helvetica,sans-Serif" font-size="8.00">uses</text>
+</g>
+<g id="node47" class="node">
+<title>DerivativeVerifierWrapper</title>
+<polygon fill="#f5f3ff" stroke="black" points="3853.22,-461.7 3853.22,-497.7 4044.01,-497.7 4044.01,-461.7 3853.22,-461.7"/>
+<text xml:space="preserve" text-anchor="middle" x="3912.73" y="-477.1" font-family="Helvetica,sans-Serif" font-size="9.00">DerivativeVerifierWrapper</text>
+<polyline fill="none" stroke="black" points="3972.25,-461.9 3972.25,-497.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4008.13" y="-477.1" font-family="Helvetica,sans-Serif" font-size="9.00">+ verify(proof)</text>
+</g>
+<g id="edge8" class="edge">
+<title>DerivativeVerifierWrapper&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M4044.38,-489.33C4070.45,-493.49 4098.45,-499.38 4123.57,-507.7 4191.92,-530.33 4263.88,-568.19 4317.55,-599.54"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="4315.65,-602.49 4326.05,-604.55 4319.21,-596.46 4315.65,-602.49"/>
+<text xml:space="preserve" text-anchor="middle" x="4183.15" y="-549.39" font-family="Helvetica,sans-Serif" font-size="8.00">uses</text>
+</g>
+</g>
+</svg>

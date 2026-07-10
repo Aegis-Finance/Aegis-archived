@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-terminal-accent px-5 py-2.5 text-sm font-medium text-white transition hover:bg-terminal-accent-dim;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border border-terminal-border bg-terminal-surface px-5 py-2.5 text-sm font-medium text-terminal-text transition hover:border-terminal-accent/40;
+  }
+  .card {
+    @apply rounded-xl border border-terminal-border bg-terminal-surface p-6 shadow-aegis;
+  }
+}

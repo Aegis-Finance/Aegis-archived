@@ -1,0 +1,687 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="5781pt" height="1032pt"
+ viewBox="0.00 0.00 5781.00 1032.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 1017.4)">
+<title>ZKCircuitArchitecture</title>
+<polygon fill="white" stroke="none" points="-14.4,14.4 -14.4,-1017.4 5766.23,-1017.4 5766.23,14.4 -14.4,14.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2875.91" y="-986.4" font-family="Helvetica,sans-Serif" font-size="14.00">Aegis ZK · 35 factory types → witness → Groth16 → VerifierFactory → consumers (Sonic)</text>
+<g id="clust1" class="cluster">
+<title>cluster_user</title>
+<polygon fill="#f3f8ff" stroke="#dbeafe" points="8,-303.4 8,-829.4 124,-829.4 124,-303.4 8,-303.4"/>
+<text xml:space="preserve" text-anchor="middle" x="66" y="-812.8" font-family="Helvetica,sans-Serif" font-size="14.00">Client layer</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_ft_ags</title>
+<polygon fill="#fffbeb" stroke="#fef3c7" points="2506,-283.8 2506,-424.6 2838,-424.6 2838,-283.8 2506,-283.8"/>
+<text xml:space="preserve" text-anchor="middle" x="2672" y="-408" font-family="Helvetica,sans-Serif" font-size="14.00">Types 1–2, 31–35 — AGS / PrivateTokenContract</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_ft_lending</title>
+<polygon fill="#fffbeb" stroke="#fef3c7" points="132,-293.4 132,-415 383,-415 383,-293.4 132,-293.4"/>
+<text xml:space="preserve" text-anchor="middle" x="257.5" y="-398.4" font-family="Helvetica,sans-Serif" font-size="14.00">Types 21–25 — lending (split circuits)</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_ft_gov_x</title>
+<polygon fill="#fffbeb" stroke="#fef3c7" points="391,-298.2 391,-410.2 759,-410.2 759,-298.2 391,-298.2"/>
+<text xml:space="preserve" text-anchor="middle" x="575" y="-393.6" font-family="Helvetica,sans-Serif" font-size="14.00">Types 3–6 — governance · privacy · bridge · derivative</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_ft_cf</title>
+<polygon fill="#fffbeb" stroke="#fef3c7" points="767,-298.2 767,-410.2 1191,-410.2 1191,-298.2 767,-298.2"/>
+<text xml:space="preserve" text-anchor="middle" x="979" y="-393.6" font-family="Helvetica,sans-Serif" font-size="14.00">Types 7–10 — crowdfunding · milestones · refunds · distribution</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_ft_tge</title>
+<polygon fill="#fffbeb" stroke="#fef9c3" points="1199,-303 1199,-405.4 1466,-405.4 1466,-303 1199,-303"/>
+<text xml:space="preserve" text-anchor="middle" x="1332.5" y="-388.8" font-family="Helvetica,sans-Serif" font-size="14.00">Types 11–13 — Dutch TGE + sybil caps</text>
+</g>
+<g id="clust7" class="cluster">
+<title>cluster_ft_defi</title>
+<polygon fill="#fffbeb" stroke="#fef3c7" points="1474,-279 1474,-429.4 1984,-429.4 1984,-279 1474,-279"/>
+<text xml:space="preserve" text-anchor="middle" x="1729" y="-412.8" font-family="Helvetica,sans-Serif" font-size="14.00">Types 14–20, 26 — analytics · rewards · AMM · insurance · staking · farming</text>
+</g>
+<g id="clust8" class="cluster">
+<title>cluster_ft_bond</title>
+<polygon fill="#fffbeb" stroke="#fef3c7" points="1992,-303.4 1992,-405 2200,-405 2200,-303.4 1992,-303.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2096" y="-388.4" font-family="Helvetica,sans-Serif" font-size="14.00">Types 27–28 — bonding curve</text>
+</g>
+<g id="clust9" class="cluster">
+<title>cluster_ft_future</title>
+<polygon fill="#f9fafb" stroke="#e5e7eb" points="2208,-303.4 2208,-405 2470,-405 2470,-303.4 2208,-303.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2339" y="-388.4" font-family="Helvetica,sans-Serif" font-size="14.00">Types 29–30 — ceremony / future slots</text>
+</g>
+<g id="clust10" class="cluster">
+<title>cluster_proof</title>
+<polygon fill="#f4fff9" stroke="#dcfce7" points="1895,-8 1895,-260 2011,-260 2011,-8 1895,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="1953" y="-243.4" font-family="Helvetica,sans-Serif" font-size="14.00">Proving pipeline</text>
+</g>
+<g id="clust11" class="cluster">
+<title>cluster_factory</title>
+<polygon fill="#fff5f5" stroke="#fee2e2" points="5602,-587 5602,-970.2 5740,-970.2 5740,-587 5602,-587"/>
+<text xml:space="preserve" text-anchor="middle" x="5671" y="-953.6" font-family="Helvetica,sans-Serif" font-size="14.00">On&#45;chain registry</text>
+</g>
+<g id="clust12" class="cluster">
+<title>cluster_consumers</title>
+<polygon fill="#fff9fa" stroke="#ffe4e6" points="2846,-295.8 2846,-690.8 5582,-690.8 5582,-295.8 2846,-295.8"/>
+<text xml:space="preserve" text-anchor="middle" x="4214" y="-674.2" font-family="Helvetica,sans-Serif" font-size="14.00">Major ZK consumers (non&#45;exhaustive helpers omitted)</text>
+</g>
+<g id="clust13" class="cluster">
+<title>cluster_external</title>
+<polygon fill="#f8fafc" stroke="#f1f5f9" points="1952,-448.4 1952,-550 2316,-550 2316,-448.4 1952,-448.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2134" y="-533.4" font-family="Helvetica,sans-Serif" font-size="14.00">Artifacts &amp; external</text>
+</g>
+<g id="node1" class="node">
+<title>User</title>
+<polygon fill="#bfdbfe" stroke="black" points="103.76,-771.8 28.24,-771.8 28.24,-735.8 103.76,-735.8 103.76,-771.8"/>
+<text xml:space="preserve" text-anchor="middle" x="66" y="-756.5" font-family="Helvetica,sans-Serif" font-size="9.00">User</text>
+<text xml:space="preserve" text-anchor="middle" x="66" y="-745.7" font-family="Helvetica,sans-Serif" font-size="9.00">(private inputs)</text>
+</g>
+<g id="node2" class="node">
+<title>Wallet</title>
+<polygon fill="#bfdbfe" stroke="black" points="93,-631 39,-631 39,-595 93,-595 93,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="66" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">Wallet</text>
+</g>
+<g id="edge1" class="edge">
+<title>User&#45;&gt;Wallet</title>
+<path fill="none" stroke="black" d="M66,-735.5C66,-712.21 66,-670.45 66,-642.49"/>
+<polygon fill="black" stroke="black" points="69.5,-642.59 66,-632.59 62.5,-642.59 69.5,-642.59"/>
+</g>
+<g id="node3" class="node">
+<title>Frontend</title>
+<polygon fill="#bfdbfe" stroke="black" points="116.27,-492.4 15.73,-492.4 15.73,-456.4 116.27,-456.4 116.27,-492.4"/>
+<text xml:space="preserve" text-anchor="middle" x="66" y="-477.1" font-family="Helvetica,sans-Serif" font-size="9.00">frontend / CLI /</text>
+<text xml:space="preserve" text-anchor="middle" x="66" y="-466.3" font-family="Helvetica,sans-Serif" font-size="9.00">sovereign wasm host</text>
+</g>
+<g id="edge2" class="edge">
+<title>Wallet&#45;&gt;Frontend</title>
+<path fill="none" stroke="black" d="M66,-594.7C66,-571.81 66,-531.17 66,-503.76"/>
+<polygon fill="black" stroke="black" points="69.5,-504.07 66,-494.07 62.5,-504.07 69.5,-504.07"/>
+</g>
+<g id="node4" class="node">
+<title>WitnessBuilder</title>
+<polygon fill="#bfdbfe" stroke="black" points="112.76,-347.4 35.24,-347.4 35.24,-311.4 112.76,-311.4 112.76,-347.4"/>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-332.1" font-family="Helvetica,sans-Serif" font-size="9.00">Witness builder</text>
+<text xml:space="preserve" text-anchor="middle" x="74" y="-321.3" font-family="Helvetica,sans-Serif" font-size="9.00">(snarkjs)</text>
+</g>
+<g id="edge3" class="edge">
+<title>Frontend&#45;&gt;WitnessBuilder</title>
+<path fill="none" stroke="black" d="M66.96,-456.15C68.31,-432.1 70.77,-388.19 72.39,-359.14"/>
+<polygon fill="black" stroke="black" points="75.88,-359.4 72.95,-349.22 68.89,-359.01 75.88,-359.4"/>
+</g>
+<g id="node42" class="node">
+<title>PrivacyEntryRouter</title>
+<polygon fill="#d1fae5" stroke="black" points="3458.52,-633.2 3359.48,-633.2 3359.48,-592.8 3458.52,-592.8 3458.52,-633.2"/>
+<text xml:space="preserve" text-anchor="middle" x="3409" y="-621.1" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#065f46">PrivacyEntryRouter</text>
+<text xml:space="preserve" text-anchor="middle" x="3409" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#065f46">(relay only;</text>
+<text xml:space="preserve" text-anchor="middle" x="3409" y="-599.5" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#065f46">ZK verified on token)</text>
+</g>
+<g id="edge41" class="edge">
+<title>Frontend&#45;&gt;PrivacyEntryRouter</title>
+<path fill="none" stroke="#059669" stroke-dasharray="5,2" d="M116.44,-478.94C332.65,-493.95 1202.71,-552.55 1918.64,-574.8 1998.12,-577.27 3272.14,-570.84 3350,-587 3352.48,-587.51 3354.98,-588.13 3357.49,-588.84"/>
+<polygon fill="#059669" stroke="#059669" points="3356.37,-592.16 3366.96,-591.92 3358.53,-585.5 3356.37,-592.16"/>
+<text xml:space="preserve" text-anchor="middle" x="1957.32" y="-562.2" font-family="Times,serif" font-size="14.00">optional relay</text>
+</g>
+<g id="node13" class="node">
+<title>ProofGenerator</title>
+<polygon fill="#bbf7d0" stroke="black" points="1988.88,-202.4 1903.12,-202.4 1903.12,-166.4 1988.88,-166.4 1988.88,-202.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-187.1" font-family="Helvetica,sans-Serif" font-size="9.00">Proof generator</text>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-176.3" font-family="Helvetica,sans-Serif" font-size="9.00">(wasm + witness)</text>
+</g>
+<g id="edge4" class="edge">
+<title>WitnessBuilder&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="black" d="M87.53,-310.9C97.4,-299.59 111.82,-285.77 128,-279 294.25,-209.45 1607.43,-189.53 1891.81,-186.02"/>
+<polygon fill="black" stroke="black" points="1891.56,-189.52 1901.52,-185.9 1891.48,-182.52 1891.56,-189.52"/>
+</g>
+<g id="node5" class="node">
+<title>ft_ags</title>
+<polygon fill="#fde68a" stroke="black" points="2634.12,-367 2515.88,-367 2515.88,-291.8 2634.12,-291.8 2634.12,-367"/>
+<text xml:space="preserve" text-anchor="middle" x="2575" y="-355.8" font-family="Helvetica,sans-Serif" font-size="8.00">mint&#45;optimized</text>
+<text xml:space="preserve" text-anchor="middle" x="2575" y="-346.2" font-family="Helvetica,sans-Serif" font-size="8.00">transfer&#45;optimized</text>
+<text xml:space="preserve" text-anchor="middle" x="2575" y="-336.6" font-family="Helvetica,sans-Serif" font-size="8.00">transfer&#45;unshield</text>
+<text xml:space="preserve" text-anchor="middle" x="2575" y="-327" font-family="Helvetica,sans-Serif" font-size="8.00">shielded&#45;transfer</text>
+<text xml:space="preserve" text-anchor="middle" x="2575" y="-317.4" font-family="Helvetica,sans-Serif" font-size="8.00">transfer&#45;to&#45;pool</text>
+<text xml:space="preserve" text-anchor="middle" x="2575" y="-307.8" font-family="Helvetica,sans-Serif" font-size="8.00">transfer&#45;commitment&#45;internal</text>
+<text xml:space="preserve" text-anchor="middle" x="2575" y="-298.2" font-family="Helvetica,sans-Serif" font-size="8.00">transfer&#45;commitment&#45;action</text>
+</g>
+<g id="edge5" class="edge">
+<title>ft_ags&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#b45309" d="M2538.27,-291.49C2527.4,-282.47 2514.92,-273.76 2502,-268 2412.63,-228.16 2122.11,-200.05 2000.41,-189.74"/>
+<polygon fill="#b45309" stroke="#b45309" points="2000.94,-186.27 1990.68,-188.93 2000.35,-193.25 2000.94,-186.27"/>
+</g>
+<g id="node6" class="node">
+<title>ft_lend</title>
+<polygon fill="#fde68a" stroke="black" points="375.02,-357.4 298.98,-357.4 298.98,-301.4 375.02,-301.4 375.02,-357.4"/>
+<text xml:space="preserve" text-anchor="middle" x="337" y="-346.2" font-family="Helvetica,sans-Serif" font-size="8.00">lending&#45;tenor</text>
+<text xml:space="preserve" text-anchor="middle" x="337" y="-336.6" font-family="Helvetica,sans-Serif" font-size="8.00">lending&#45;liquidity</text>
+<text xml:space="preserve" text-anchor="middle" x="337" y="-327" font-family="Helvetica,sans-Serif" font-size="8.00">lending&#45;repay</text>
+<text xml:space="preserve" text-anchor="middle" x="337" y="-317.4" font-family="Helvetica,sans-Serif" font-size="8.00">lending&#45;withdraw</text>
+<text xml:space="preserve" text-anchor="middle" x="337" y="-307.8" font-family="Helvetica,sans-Serif" font-size="8.00">lending&#45;liquidate</text>
+</g>
+<g id="edge6" class="edge">
+<title>ft_lend&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#b45309" d="M357.9,-301C365.99,-292.43 375.97,-283.92 387,-279 526.69,-216.67 1631.45,-191.5 1891.37,-186.41"/>
+<polygon fill="#b45309" stroke="#b45309" points="1891.31,-189.91 1901.24,-186.22 1891.17,-182.91 1891.31,-189.91"/>
+</g>
+<g id="node7" class="node">
+<title>ft_gov</title>
+<polygon fill="#fde68a" stroke="black" points="750.9,-352.6 693.1,-352.6 693.1,-306.2 750.9,-306.2 750.9,-352.6"/>
+<text xml:space="preserve" text-anchor="middle" x="722" y="-341.4" font-family="Helvetica,sans-Serif" font-size="8.00">governance</text>
+<text xml:space="preserve" text-anchor="middle" x="722" y="-331.8" font-family="Helvetica,sans-Serif" font-size="8.00">privacy</text>
+<text xml:space="preserve" text-anchor="middle" x="722" y="-322.2" font-family="Helvetica,sans-Serif" font-size="8.00">bridge</text>
+<text xml:space="preserve" text-anchor="middle" x="722" y="-312.6" font-family="Helvetica,sans-Serif" font-size="8.00">derivative</text>
+</g>
+<g id="edge7" class="edge">
+<title>ft_gov&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#b45309" d="M734.9,-305.83C741.87,-295.84 751.42,-285 763,-279 864.01,-226.6 1671.79,-194.93 1891.18,-187.24"/>
+<polygon fill="#b45309" stroke="#b45309" points="1891.3,-190.74 1901.17,-186.89 1891.06,-183.74 1891.3,-190.74"/>
+</g>
+<g id="node8" class="node">
+<title>ft_cf</title>
+<polygon fill="#fde68a" stroke="black" points="1183.13,-352.6 1108.87,-352.6 1108.87,-306.2 1183.13,-306.2 1183.13,-352.6"/>
+<text xml:space="preserve" text-anchor="middle" x="1146" y="-341.4" font-family="Helvetica,sans-Serif" font-size="8.00">crowdfunding</text>
+<text xml:space="preserve" text-anchor="middle" x="1146" y="-331.8" font-family="Helvetica,sans-Serif" font-size="8.00">milestone</text>
+<text xml:space="preserve" text-anchor="middle" x="1146" y="-322.2" font-family="Helvetica,sans-Serif" font-size="8.00">refund</text>
+<text xml:space="preserve" text-anchor="middle" x="1146" y="-312.6" font-family="Helvetica,sans-Serif" font-size="8.00">tokendistribution</text>
+</g>
+<g id="edge8" class="edge">
+<title>ft_cf&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#b45309" d="M1162.65,-305.78C1171.18,-295.9 1182.42,-285.18 1195,-279 1318.12,-218.5 1740.04,-194.42 1891.4,-187.6"/>
+<polygon fill="#b45309" stroke="#b45309" points="1891.32,-191.11 1901.16,-187.17 1891.01,-184.12 1891.32,-191.11"/>
+</g>
+<g id="node9" class="node">
+<title>ft_tge</title>
+<polygon fill="#fde047" stroke="black" points="1457.9,-347.8 1388.1,-347.8 1388.1,-311 1457.9,-311 1457.9,-347.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1423" y="-336.6" font-family="Helvetica,sans-Serif" font-size="8.00">auction</text>
+<text xml:space="preserve" text-anchor="middle" x="1423" y="-327" font-family="Helvetica,sans-Serif" font-size="8.00">auction&#45;claim</text>
+<text xml:space="preserve" text-anchor="middle" x="1423" y="-317.4" font-family="Helvetica,sans-Serif" font-size="8.00">sybil&#45;protection</text>
+</g>
+<g id="edge9" class="edge">
+<title>ft_tge&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#b45309" d="M1435.38,-310.64C1443.87,-299.81 1456.1,-286.64 1470,-279 1608.22,-203.09 1798.89,-188.15 1891.35,-185.6"/>
+<polygon fill="#b45309" stroke="#b45309" points="1891.23,-189.1 1901.14,-185.37 1891.06,-182.11 1891.23,-189.1"/>
+</g>
+<g id="node10" class="node">
+<title>ft_defi</title>
+<polygon fill="#fde68a" stroke="black" points="1976.23,-371.8 1915.77,-371.8 1915.77,-287 1976.23,-287 1976.23,-371.8"/>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-360.6" font-family="Helvetica,sans-Serif" font-size="8.00">analytics</text>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-351" font-family="Helvetica,sans-Serif" font-size="8.00">reward</text>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-341.4" font-family="Helvetica,sans-Serif" font-size="8.00">leaderboard</text>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-331.8" font-family="Helvetica,sans-Serif" font-size="8.00">aggregator</text>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-322.2" font-family="Helvetica,sans-Serif" font-size="8.00">private&#45;amm</text>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-312.6" font-family="Helvetica,sans-Serif" font-size="8.00">insurance</text>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-303" font-family="Helvetica,sans-Serif" font-size="8.00">staking</text>
+<text xml:space="preserve" text-anchor="middle" x="1946" y="-293.4" font-family="Helvetica,sans-Serif" font-size="8.00">farming</text>
+</g>
+<g id="edge10" class="edge">
+<title>ft_defi&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#b45309" d="M1946,-286.65C1946,-263.36 1946,-234.94 1946,-214.15"/>
+<polygon fill="#b45309" stroke="#b45309" points="1949.5,-214.39 1946,-204.39 1942.5,-214.39 1949.5,-214.39"/>
+</g>
+<g id="node11" class="node">
+<title>ft_bond</title>
+<polygon fill="#fde68a" stroke="black" points="2102.14,-347.4 1999.86,-347.4 1999.86,-311.4 2102.14,-311.4 2102.14,-347.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2051" y="-331.8" font-family="Helvetica,sans-Serif" font-size="8.00">bonding&#45;curve&#45;purchase</text>
+<text xml:space="preserve" text-anchor="middle" x="2051" y="-322.2" font-family="Helvetica,sans-Serif" font-size="8.00">bonding&#45;curve&#45;sell</text>
+</g>
+<g id="edge11" class="edge">
+<title>ft_bond&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#b45309" d="M2038.33,-311.15C2020.2,-286.46 1986.69,-240.82 1965.42,-211.84"/>
+<polygon fill="#b45309" stroke="#b45309" points="1968.35,-209.92 1959.61,-203.93 1962.7,-214.06 1968.35,-209.92"/>
+</g>
+<g id="node12" class="node">
+<title>ft_future</title>
+<polygon fill="#e5e7eb" stroke="black" points="2270,-347.4 2216,-347.4 2216,-311.4 2270,-311.4 2270,-347.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2243" y="-331.8" font-family="Helvetica,sans-Serif" font-size="8.00">batch</text>
+<text xml:space="preserve" text-anchor="middle" x="2243" y="-322.2" font-family="Helvetica,sans-Serif" font-size="8.00">recursive</text>
+</g>
+<g id="edge12" class="edge">
+<title>ft_future&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#b45309" d="M2232.96,-311.27C2226,-300.7 2215.87,-287.57 2204,-279 2141.65,-233.99 2055.38,-208.53 2000.13,-195.86"/>
+<polygon fill="#b45309" stroke="#b45309" points="2001.17,-192.51 1990.65,-193.75 1999.65,-199.34 2001.17,-192.51"/>
+</g>
+<g id="node14" class="node">
+<title>Groth16Pipeline</title>
+<polygon fill="#bbf7d0" stroke="black" points="1989.76,-129.4 1906.24,-129.4 1906.24,-93.4 1989.76,-93.4 1989.76,-129.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1948" y="-114.1" font-family="Helvetica,sans-Serif" font-size="9.00">Groth16</text>
+<text xml:space="preserve" text-anchor="middle" x="1948" y="-103.3" font-family="Helvetica,sans-Serif" font-size="9.00">(snarkjs / prover)</text>
+</g>
+<g id="edge13" class="edge">
+<title>ProofGenerator&#45;&gt;Groth16Pipeline</title>
+<path fill="none" stroke="#2563eb" d="M1946.48,-166.21C1946.7,-158.54 1946.96,-149.29 1947.2,-140.64"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="1950.69,-141.04 1947.48,-130.94 1943.7,-140.84 1950.69,-141.04"/>
+</g>
+<g id="node15" class="node">
+<title>Groth16VerifierImpl</title>
+<polygon fill="#86efac" stroke="black" points="1997.02,-56.4 1908.98,-56.4 1908.98,-16 1997.02,-16 1997.02,-56.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1953" y="-44.3" font-family="Helvetica,sans-Serif" font-size="9.00">Groth16Verifier</text>
+<text xml:space="preserve" text-anchor="middle" x="1953" y="-33.5" font-family="Helvetica,sans-Serif" font-size="9.00">per&#45;type bytecode</text>
+<text xml:space="preserve" text-anchor="middle" x="1953" y="-22.7" font-family="Helvetica,sans-Serif" font-size="9.00">at factory slots</text>
+</g>
+<g id="edge14" class="edge">
+<title>Groth16Pipeline&#45;&gt;Groth16VerifierImpl</title>
+<path fill="none" stroke="#2563eb" d="M1949.18,-93.05C1949.7,-85.55 1950.31,-76.55 1950.9,-67.98"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="1954.37,-68.47 1951.56,-58.26 1947.39,-67.99 1954.37,-68.47"/>
+</g>
+<g id="node16" class="node">
+<title>VerifierFactory</title>
+<polygon fill="#fecaca" stroke="black" points="5723.9,-774 5610.1,-774 5610.1,-733.6 5723.9,-733.6 5723.9,-774"/>
+<text xml:space="preserve" text-anchor="middle" x="5667" y="-761.9" font-family="Helvetica,sans-Serif" font-size="9.00">VerifierFactory</text>
+<text xml:space="preserve" text-anchor="middle" x="5667" y="-751.1" font-family="Helvetica,sans-Serif" font-size="9.00">35 type strings</text>
+<text xml:space="preserve" text-anchor="middle" x="5667" y="-740.3" font-family="Helvetica,sans-Serif" font-size="9.00">+ CeremonyVerifier gate</text>
+</g>
+<g id="edge15" class="edge">
+<title>Groth16VerifierImpl&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#2563eb" d="M1997.49,-37.49C2413.22,-40.25 5602,-63.01 5602,-110.4 5602,-614 5602,-614 5602,-614 5602,-649.16 5606.01,-658.99 5621,-690.8 5626.56,-702.59 5634.53,-714.37 5642.28,-724.44"/>
+<polygon fill="#2563eb" stroke="#2563eb" points="5639.33,-726.36 5648.31,-731.98 5644.8,-721.99 5639.33,-726.36"/>
+</g>
+<g id="node17" class="node">
+<title>CeremonyVerifier</title>
+<polygon fill="#fecaca" stroke="black" points="5731.77,-631 5630.23,-631 5630.23,-595 5731.77,-595 5731.77,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="5681" y="-615.7" font-family="Helvetica,sans-Serif" font-size="9.00">CeremonyVerifier</text>
+<text xml:space="preserve" text-anchor="middle" x="5681" y="-604.9" font-family="Helvetica,sans-Serif" font-size="9.00">(finality / deploy gate)</text>
+</g>
+<g id="edge16" class="edge">
+<title>VerifierFactory&#45;&gt;CeremonyVerifier</title>
+<path fill="none" stroke="#7c3aed" stroke-dasharray="1,5" d="M5668.98,-733.21C5671.36,-709.62 5675.37,-669.81 5678.1,-642.74"/>
+<polygon fill="#7c3aed" stroke="#7c3aed" points="5681.58,-643.11 5679.1,-632.81 5674.62,-642.41 5681.58,-643.11"/>
+<text xml:space="preserve" text-anchor="middle" x="5683.99" y="-703" font-family="Times,serif" font-size="14.00">gate</text>
+</g>
+<g id="node19" class="node">
+<title>PrivateTokenContract</title>
+<polygon fill="#fce7f3" stroke="black" points="3460.52,-492.4 3357.48,-492.4 3357.48,-456.4 3460.52,-456.4 3460.52,-492.4"/>
+<text xml:space="preserve" text-anchor="middle" x="3409" y="-471.7" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateTokenContract</text>
+</g>
+<g id="edge18" class="edge">
+<title>VerifierFactory&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#dc2626" d="M5609.77,-752.89C5269.58,-753.31 3510.03,-753.58 2971,-715.6 2884.11,-709.48 2834.15,-756.18 2776.58,-690.8 2613.85,-505.99 3155.98,-479.57 3345.79,-475.93"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="3345.79,-479.43 3355.73,-475.76 3345.67,-472.43 3345.79,-479.43"/>
+<text xml:space="preserve" text-anchor="middle" x="2810.79" y="-610.9" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node20" class="node">
+<title>PrivateGovernance</title>
+<polygon fill="#fce7f3" stroke="black" points="5201.91,-633.2 5072.09,-633.2 5072.09,-592.8 5201.91,-592.8 5201.91,-633.2"/>
+<text xml:space="preserve" text-anchor="middle" x="5137" y="-621.1" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateGovernance</text>
+<text xml:space="preserve" text-anchor="middle" x="5137" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">+ GovernanceProofValidator</text>
+<text xml:space="preserve" text-anchor="middle" x="5137" y="-599.5" font-family="Helvetica,sans-Serif" font-size="9.00">(governance type)</text>
+</g>
+<g id="edge19" class="edge">
+<title>VerifierFactory&#45;&gt;PrivateGovernance</title>
+<path fill="none" stroke="#dc2626" d="M5609.84,-750.33C5513.47,-745.71 5322.88,-734.48 5258.58,-715.6 5217.03,-703.4 5180.6,-667.78 5158.71,-642.16"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="5161.63,-640.2 5152.56,-634.73 5156.24,-644.67 5161.63,-640.2"/>
+<text xml:space="preserve" text-anchor="middle" x="5292.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node22" class="node">
+<title>PrivateLendingContract</title>
+<polygon fill="#fce7f3" stroke="black" points="5330.03,-631 5219.97,-631 5219.97,-595 5330.03,-595 5330.03,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="5275" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateLendingContract</text>
+</g>
+<g id="edge20" class="edge">
+<title>VerifierFactory&#45;&gt;PrivateLendingContract</title>
+<path fill="none" stroke="#dc2626" d="M5609.72,-751.32C5531.25,-748.4 5395.2,-739.9 5352.58,-715.6 5322.99,-698.73 5300.99,-665.56 5288.12,-641.71"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="5291.24,-640.12 5283.55,-632.84 5285.02,-643.33 5291.24,-640.12"/>
+<text xml:space="preserve" text-anchor="middle" x="5386.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node23" class="node">
+<title>PrivateAMMContract</title>
+<polygon fill="#fce7f3" stroke="black" points="5447.51,-631 5348.49,-631 5348.49,-595 5447.51,-595 5447.51,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="5398" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateAMMContract</text>
+</g>
+<g id="edge21" class="edge">
+<title>VerifierFactory&#45;&gt;PrivateAMMContract</title>
+<path fill="none" stroke="#dc2626" d="M5609.66,-749.83C5550.8,-745.69 5464.28,-736.22 5438.58,-715.6 5416.38,-697.79 5406.26,-666.01 5401.69,-642.72"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="5405.15,-642.2 5400.03,-632.93 5398.25,-643.37 5405.15,-642.2"/>
+<text xml:space="preserve" text-anchor="middle" x="5472.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node24" class="node">
+<title>PrivateStakingContract</title>
+<polygon fill="#fce7f3" stroke="black" points="5574.02,-631 5465.98,-631 5465.98,-595 5574.02,-595 5574.02,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="5520" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateStakingContract</text>
+</g>
+<g id="edge22" class="edge">
+<title>VerifierFactory&#45;&gt;PrivateStakingContract</title>
+<path fill="none" stroke="#dc2626" d="M5609.83,-745.66C5573.35,-739.8 5530.86,-730.07 5519.58,-715.6 5503.59,-695.08 5506.17,-664.48 5511.22,-642.22"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="5514.59,-643.17 5513.71,-632.61 5507.82,-641.41 5514.59,-643.17"/>
+<text xml:space="preserve" text-anchor="middle" x="5553.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node25" class="node">
+<title>PrivateYieldFarming</title>
+<polygon fill="#fce7f3" stroke="black" points="2951.52,-631 2854.48,-631 2854.48,-595 2951.52,-595 2951.52,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="2903" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateYieldFarming</text>
+</g>
+<g id="edge23" class="edge">
+<title>VerifierFactory&#45;&gt;PrivateYieldFarming</title>
+<path fill="none" stroke="#dc2626" d="M5609.89,-752.95C5250.09,-753.78 3303.93,-756.34 3042.58,-715.6 3005.14,-709.76 2992.07,-712.5 2961,-690.8 2942.62,-677.97 2927.58,-657.49 2917.42,-640.91"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="2920.57,-639.37 2912.5,-632.5 2914.53,-642.9 2920.57,-639.37"/>
+<text xml:space="preserve" text-anchor="middle" x="3076.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node26" class="node">
+<title>PrivateDerivatives</title>
+<polygon fill="#fce7f3" stroke="black" points="3058.26,-631 2969.74,-631 2969.74,-595 3058.26,-595 3058.26,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="3014" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateDerivatives</text>
+</g>
+<g id="edge24" class="edge">
+<title>VerifierFactory&#45;&gt;PrivateDerivatives</title>
+<path fill="none" stroke="#dc2626" d="M5609.87,-752.74C5261.43,-752.27 3429.2,-748.24 3181.58,-715.6 3151.32,-711.61 3144.86,-705.1 3115,-698.8 3094.27,-694.43 3085.92,-702.11 3068,-690.8 3049.4,-679.05 3035.4,-658.34 3026.32,-641.38"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="3029.61,-640.14 3021.99,-632.78 3023.36,-643.28 3029.61,-640.14"/>
+<text xml:space="preserve" text-anchor="middle" x="3215.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node27" class="node">
+<title>DecentralizedInsurance</title>
+<polygon fill="#fce7f3" stroke="black" points="3187.28,-631 3076.72,-631 3076.72,-595 3187.28,-595 3187.28,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="3132" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">DecentralizedInsurance</text>
+</g>
+<g id="edge25" class="edge">
+<title>VerifierFactory&#45;&gt;DecentralizedInsurance</title>
+<path fill="none" stroke="#dc2626" d="M5609.86,-753.01C5271.28,-754.08 3534.91,-757.47 3301.58,-715.6 3279.51,-711.64 3275.79,-704.09 3254,-698.8 3228.71,-692.66 3218.75,-703.43 3196,-690.8 3175.19,-679.26 3158.32,-658.05 3147.13,-640.84"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="3150.25,-639.23 3142.01,-632.56 3144.29,-642.91 3150.25,-639.23"/>
+<text xml:space="preserve" text-anchor="middle" x="3335.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node28" class="node">
+<title>DecentralizedPrivacyRewards</title>
+<polygon fill="#fce7f3" stroke="black" points="3341.02,-631 3204.98,-631 3204.98,-595 3341.02,-595 3341.02,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="3273" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">DecentralizedPrivacyRewards</text>
+</g>
+<g id="edge26" class="edge">
+<title>VerifierFactory&#45;&gt;DecentralizedPrivacyRewards</title>
+<path fill="none" stroke="#dc2626" d="M5609.63,-752.62C5314.67,-751.55 3966.76,-745.1 3549.58,-715.6 3505,-712.45 3390.17,-710.4 3350,-690.8 3326.3,-679.24 3305.54,-657.44 3291.57,-640.01"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="3294.71,-638.34 3285.83,-632.57 3289.17,-642.62 3294.71,-638.34"/>
+<text xml:space="preserve" text-anchor="middle" x="3583.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node29" class="node">
+<title>CrossChainPrivacyBridge</title>
+<polygon fill="#fce7f3" stroke="black" points="3595.27,-631 3476.73,-631 3476.73,-595 3595.27,-595 3595.27,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="3536" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">CrossChainPrivacyBridge</text>
+</g>
+<g id="edge27" class="edge">
+<title>VerifierFactory&#45;&gt;CrossChainPrivacyBridge</title>
+<path fill="none" stroke="#dc2626" d="M5610.01,-752.53C5336.77,-751.09 4158.92,-743.36 3792.58,-715.6 3708.73,-709.24 3679.39,-730.02 3605,-690.8 3583.06,-679.23 3564.68,-657.73 3552.42,-640.42"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="3555.61,-638.89 3547.1,-632.57 3549.81,-642.81 3555.61,-638.89"/>
+<text xml:space="preserve" text-anchor="middle" x="3826.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node30" class="node">
+<title>TokenDistributionSale</title>
+<polygon fill="#fef9c3" stroke="black" points="3844.02,-631 3739.98,-631 3739.98,-595 3844.02,-595 3844.02,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="3792" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">TokenDistributionSale</text>
+</g>
+<g id="edge28" class="edge">
+<title>VerifierFactory&#45;&gt;TokenDistributionSale</title>
+<path fill="none" stroke="#dc2626" d="M5609.71,-752.61C5327.85,-751.52 4095.16,-745.1 3926.58,-715.6 3892.59,-709.65 3881.24,-710.64 3853,-690.8 3834.42,-677.75 3818.65,-657.46 3807.8,-641.02"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="3810.81,-639.23 3802.51,-632.65 3804.9,-642.97 3810.81,-639.23"/>
+<text xml:space="preserve" text-anchor="middle" x="3960.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node31" class="node">
+<title>AutomatedDutchAuction</title>
+<polygon fill="#fef9c3" stroke="black" points="3975.53,-631 3862.47,-631 3862.47,-595 3975.53,-595 3975.53,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="3919" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">AutomatedDutchAuction</text>
+</g>
+<g id="edge29" class="edge">
+<title>VerifierFactory&#45;&gt;AutomatedDutchAuction</title>
+<path fill="none" stroke="#dc2626" d="M5609.74,-752.47C5341.46,-750.79 4215.41,-742.19 4060.58,-715.6 4025.74,-709.62 4014.4,-710.44 3985,-690.8 3965.33,-677.66 3948.1,-657.11 3936.18,-640.57"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="3939.24,-638.84 3930.66,-632.63 3933.49,-642.84 3939.24,-638.84"/>
+<text xml:space="preserve" text-anchor="middle" x="4094.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node32" class="node">
+<title>TimeLockPurchaseLimits</title>
+<polygon fill="#fef9c3" stroke="black" points="4110.27,-631 3993.73,-631 3993.73,-595 4110.27,-595 4110.27,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="4052" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">TimeLockPurchaseLimits</text>
+</g>
+<g id="edge30" class="edge">
+<title>VerifierFactory&#45;&gt;TimeLockPurchaseLimits</title>
+<path fill="none" stroke="#dc2626" d="M5609.71,-752.43C5354.9,-750.64 4330.77,-741.84 4189.58,-715.6 4157.3,-709.6 4147.2,-709.18 4120,-690.8 4100.14,-677.38 4082.37,-656.84 4069.98,-640.38"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="4072.93,-638.5 4064.22,-632.47 4067.27,-642.62 4072.93,-638.5"/>
+<text xml:space="preserve" text-anchor="middle" x="4223.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node33" class="node">
+<title>AutomatedBondingCurve</title>
+<polygon fill="#fef9c3" stroke="black" points="4245.28,-631 4128.72,-631 4128.72,-595 4245.28,-595 4245.28,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="4187" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">AutomatedBondingCurve</text>
+</g>
+<g id="edge31" class="edge">
+<title>VerifierFactory&#45;&gt;AutomatedBondingCurve</title>
+<path fill="none" stroke="#dc2626" d="M5609.95,-753.02C5366.43,-753.74 4420.74,-754.01 4293.58,-715.6 4254.09,-703.67 4222.03,-666.4 4203.73,-640.49"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="4206.77,-638.74 4198.26,-632.44 4200.99,-642.68 4206.77,-638.74"/>
+<text xml:space="preserve" text-anchor="middle" x="4327.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node34" class="node">
+<title>PrivateAnalytics</title>
+<polygon fill="#e0f2fe" stroke="black" points="4343.01,-631 4262.99,-631 4262.99,-595 4343.01,-595 4343.01,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="4303" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">PrivateAnalytics</text>
+</g>
+<g id="edge32" class="edge">
+<title>VerifierFactory&#45;&gt;PrivateAnalytics</title>
+<path fill="none" stroke="#dc2626" d="M5609.74,-752.79C5400.07,-752.48 4674.54,-748.97 4445.58,-715.6 4403,-709.39 4386.74,-716.18 4352,-690.8 4335.03,-678.4 4322.47,-658.18 4314.32,-641.6"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="4317.6,-640.34 4310.23,-632.72 4311.24,-643.27 4317.6,-640.34"/>
+<text xml:space="preserve" text-anchor="middle" x="4479.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node35" class="node">
+<title>OnChainPrivacyLeaderboard</title>
+<polygon fill="#e0f2fe" stroke="black" points="4493.03,-631 4360.97,-631 4360.97,-595 4493.03,-595 4493.03,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="4427" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">OnChainPrivacyLeaderboard</text>
+</g>
+<g id="edge33" class="edge">
+<title>VerifierFactory&#45;&gt;OnChainPrivacyLeaderboard</title>
+<path fill="none" stroke="#dc2626" d="M5609.93,-752.8C5416.08,-752.49 4783.86,-748.89 4583.58,-715.6 4546.2,-709.39 4534.38,-710.48 4502,-690.8 4480.37,-677.65 4460.57,-656.83 4446.76,-640.18"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="4449.67,-638.22 4440.68,-632.62 4444.22,-642.61 4449.67,-638.22"/>
+<text xml:space="preserve" text-anchor="middle" x="4617.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node36" class="node">
+<title>HyperOptimizedAggregator</title>
+<polygon fill="#e0f2fe" stroke="black" points="4636.53,-631 4511.47,-631 4511.47,-595 4636.53,-595 4636.53,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="4574" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">HyperOptimizedAggregator</text>
+</g>
+<g id="edge34" class="edge">
+<title>VerifierFactory&#45;&gt;HyperOptimizedAggregator</title>
+<path fill="none" stroke="#dc2626" d="M5609.68,-752.17C5413.75,-749.82 4777.94,-740.32 4689.58,-715.6 4647.88,-703.93 4612.65,-666.31 4592.41,-640.27"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="4595.37,-638.38 4586.56,-632.49 4589.77,-642.58 4595.37,-638.38"/>
+<text xml:space="preserve" text-anchor="middle" x="4723.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node37" class="node">
+<title>AegisCrowdShield</title>
+<polygon fill="#cffafe" stroke="black" points="4743.77,-631 4654.23,-631 4654.23,-595 4743.77,-595 4743.77,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="4699" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">AegisCrowdShield</text>
+</g>
+<g id="edge35" class="edge">
+<title>VerifierFactory&#45;&gt;AegisCrowdShield</title>
+<path fill="none" stroke="#dc2626" d="M5609.68,-752.06C5427.51,-749.49 4869.21,-739.71 4791.58,-715.6 4755.13,-704.28 4728.08,-667.44 4712.92,-641.39"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="4715.99,-639.7 4708.07,-632.65 4709.87,-643.1 4715.99,-639.7"/>
+<text xml:space="preserve" text-anchor="middle" x="4825.79" y="-705.1" font-family="Times,serif" font-size="7.00">verifyProof / getVerifier</text>
+</g>
+<g id="node38" class="node">
+<title>MilestoneVerifier</title>
+<polygon fill="#cffafe" stroke="black" points="4844.51,-631 4761.49,-631 4761.49,-595 4844.51,-595 4844.51,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="4803" y="-615.7" font-family="Helvetica,sans-Serif" font-size="9.00">MilestoneVerifier</text>
+<text xml:space="preserve" text-anchor="middle" x="4803" y="-604.9" font-family="Helvetica,sans-Serif" font-size="9.00">(milestone VK)</text>
+</g>
+<g id="edge36" class="edge">
+<title>VerifierFactory&#45;&gt;MilestoneVerifier</title>
+<path fill="none" stroke="#dc2626" stroke-dasharray="5,2" d="M5609.7,-752.56C5457.28,-751.49 5044.44,-745.83 4911.82,-715.6 4884.16,-709.29 4874.77,-709 4853,-690.8 4836.98,-677.41 4824.24,-657.56 4815.64,-641.4"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="4818.9,-640.1 4811.26,-632.76 4812.66,-643.26 4818.9,-640.1"/>
+<text xml:space="preserve" text-anchor="middle" x="4932.91" y="-705.1" font-family="Times,serif" font-size="7.00">registered VKs</text>
+</g>
+<g id="node39" class="node">
+<title>RefundVerifier</title>
+<polygon fill="#cffafe" stroke="black" points="4935.76,-631 4862.24,-631 4862.24,-595 4935.76,-595 4935.76,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="4899" y="-615.7" font-family="Helvetica,sans-Serif" font-size="9.00">RefundVerifier</text>
+<text xml:space="preserve" text-anchor="middle" x="4899" y="-604.9" font-family="Helvetica,sans-Serif" font-size="9.00">(refund VK)</text>
+</g>
+<g id="edge37" class="edge">
+<title>VerifierFactory&#45;&gt;RefundVerifier</title>
+<path fill="none" stroke="#dc2626" stroke-dasharray="5,2" d="M5610.02,-753.63C5498.26,-754.35 5242.82,-751.47 5031.82,-715.6 4992.26,-708.88 4976.83,-715.24 4945,-690.8 4928.62,-678.22 4916.85,-658.01 4909.32,-641.47"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="4912.7,-640.49 4905.57,-632.65 4906.26,-643.22 4912.7,-640.49"/>
+<text xml:space="preserve" text-anchor="middle" x="5052.91" y="-705.1" font-family="Times,serif" font-size="7.00">registered VKs</text>
+</g>
+<g id="node40" class="node">
+<title>CrowdfundingVerifier</title>
+<polygon fill="#cffafe" stroke="black" points="5054.02,-631 4953.98,-631 4953.98,-595 5054.02,-595 5054.02,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="5004" y="-615.7" font-family="Helvetica,sans-Serif" font-size="9.00">CrowdfundingVerifier</text>
+<text xml:space="preserve" text-anchor="middle" x="5004" y="-604.9" font-family="Helvetica,sans-Serif" font-size="9.00">(crowdfunding VK)</text>
+</g>
+<g id="edge38" class="edge">
+<title>VerifierFactory&#45;&gt;CrowdfundingVerifier</title>
+<path fill="none" stroke="#dc2626" stroke-dasharray="5,2" d="M5609.86,-750.99C5518.27,-747.52 5333.12,-738.17 5177.82,-715.6 5126.15,-708.09 5107.12,-718.72 5063,-690.8 5043.82,-678.66 5028.46,-657.97 5018.23,-641.12"/>
+<polygon fill="#dc2626" stroke="#dc2626" points="5021.32,-639.47 5013.29,-632.55 5015.25,-642.96 5021.32,-639.47"/>
+<text xml:space="preserve" text-anchor="middle" x="5198.91" y="-705.1" font-family="Times,serif" font-size="7.00">registered VKs</text>
+</g>
+<g id="node48" class="node">
+<title>AGSFeeMonetization</title>
+<polygon fill="#ffedd5" stroke="black" points="2397.77,-631 2296.23,-631 2296.23,-595 2397.77,-595 2397.77,-631"/>
+<text xml:space="preserve" text-anchor="middle" x="2347" y="-615.7" font-family="Helvetica,sans-Serif" font-size="9.00">AGSFeeMonetization</text>
+<text xml:space="preserve" text-anchor="middle" x="2347" y="-604.9" font-family="Helvetica,sans-Serif" font-size="9.00">(Sonic FeeM)</text>
+</g>
+<g id="edge45" class="edge">
+<title>VerifierFactory&#45;&gt;AGSFeeMonetization</title>
+<path fill="none" stroke="#ea580c" stroke-dasharray="1,5" d="M5609.62,-752.87C5226.58,-753.21 3046.64,-753.47 2754,-715.6 2629.32,-699.46 2487.71,-658.89 2408.71,-634.17"/>
+<polygon fill="#ea580c" stroke="#ea580c" points="2410.02,-630.92 2399.43,-631.25 2407.92,-637.59 2410.02,-630.92"/>
+</g>
+<g id="node18" class="node">
+<title>RecursiveProofAggregator</title>
+<polygon fill="#e5e7eb" stroke="black" points="5732.03,-912.6 5609.97,-912.6 5609.97,-872.2 5732.03,-872.2 5732.03,-912.6"/>
+<text xml:space="preserve" text-anchor="middle" x="5671" y="-900.5" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#374151">RecursiveProofAggregator</text>
+<text xml:space="preserve" text-anchor="middle" x="5671" y="-889.7" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#374151">(batch / recursive</text>
+<text xml:space="preserve" text-anchor="middle" x="5671" y="-878.9" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#374151">consumers when wired)</text>
+</g>
+<g id="edge17" class="edge">
+<title>RecursiveProofAggregator&#45;&gt;VerifierFactory</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M5670.43,-871.83C5669.77,-849.31 5668.68,-812.04 5667.9,-785.62"/>
+<polygon fill="#64748b" stroke="#64748b" points="5671.41,-785.74 5667.62,-775.85 5664.41,-785.95 5671.41,-785.74"/>
+<text xml:space="preserve" text-anchor="middle" x="5710.82" y="-841.6" font-family="Times,serif" font-size="14.00">aggregate path</text>
+</g>
+<g id="node43" class="node">
+<title>TransparentTrading</title>
+<polygon fill="#e2e8f0" stroke="black" points="3454.27,-355 3363.73,-355 3363.73,-303.8 3454.27,-303.8 3454.27,-355"/>
+<text xml:space="preserve" text-anchor="middle" x="3409" y="-342.9" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#334155">PublicPoolRouter /</text>
+<text xml:space="preserve" text-anchor="middle" x="3409" y="-332.1" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#334155">RFQ / limits /</text>
+<text xml:space="preserve" text-anchor="middle" x="3409" y="-321.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#334155">escrow</text>
+<text xml:space="preserve" text-anchor="middle" x="3409" y="-310.5" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#334155">(no factory proof)</text>
+</g>
+<g id="edge44" class="edge">
+<title>PrivateTokenContract&#45;&gt;TransparentTrading</title>
+<path fill="none" stroke="#0d9488" stroke-dasharray="5,2" d="M3409,-456.15C3409,-434.08 3409,-395.29 3409,-366.61"/>
+<polygon fill="#0d9488" stroke="#0d9488" points="3412.5,-366.91 3409,-356.91 3405.5,-366.91 3412.5,-366.91"/>
+</g>
+<g id="node21" class="node">
+<title>GovernanceDelegation</title>
+<polygon fill="#fce7f3" stroke="black" points="5197.53,-492.4 5076.47,-492.4 5076.47,-456.4 5197.53,-456.4 5197.53,-492.4"/>
+<text xml:space="preserve" text-anchor="middle" x="5137" y="-477.1" font-family="Helvetica,sans-Serif" font-size="9.00">GovernanceDelegation</text>
+<text xml:space="preserve" text-anchor="middle" x="5137" y="-466.3" font-family="Helvetica,sans-Serif" font-size="9.00">(same governance proofs)</text>
+</g>
+<g id="edge40" class="edge">
+<title>PrivateGovernance&#45;&gt;GovernanceDelegation</title>
+<path fill="none" stroke="#9333ea" stroke-dasharray="5,2" d="M5131.25,-581.16C5129.62,-553.86 5129.98,-514.99 5132.32,-492.77"/>
+<polygon fill="#9333ea" stroke="#9333ea" points="5127.74,-581.21 5131.99,-590.92 5134.72,-580.68 5127.74,-581.21"/>
+</g>
+<g id="edge39" class="edge">
+<title>GovernanceDelegation&#45;&gt;PrivateGovernance</title>
+<path fill="none" stroke="#9333ea" stroke-dasharray="5,2" d="M5141.68,-492.77C5144.02,-514.99 5144.38,-553.86 5142.75,-581.16"/>
+<polygon fill="#9333ea" stroke="#9333ea" points="5139.28,-580.68 5142.01,-590.92 5146.26,-581.21 5139.28,-580.68"/>
+</g>
+<g id="node47" class="node">
+<title>OtherChains</title>
+<polygon fill="#e2e8f0" stroke="black" points="2308.01,-492.4 2233.99,-492.4 2233.99,-456.4 2308.01,-456.4 2308.01,-492.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2271" y="-471.7" font-family="Helvetica,sans-Serif" font-size="9.00">Partner chains</text>
+</g>
+<g id="edge48" class="edge">
+<title>CrossChainPrivacyBridge&#45;&gt;OtherChains</title>
+<path fill="none" stroke="#a855f7" d="M3494.49,-594.56C3485.87,-591.56 3476.74,-588.82 3468,-587 3195.17,-530.08 3119.46,-576.29 2842,-550 2647.85,-531.6 2418.04,-497.93 2319.65,-482.94"/>
+<polygon fill="#a855f7" stroke="#a855f7" points="2320.22,-479.49 2309.8,-481.44 2319.16,-486.41 2320.22,-479.49"/>
+</g>
+<g id="node41" class="node">
+<title>SonicGatewayWrapper</title>
+<polygon fill="#ede9fe" stroke="black" points="3722.27,-633.2 3613.73,-633.2 3613.73,-592.8 3722.27,-592.8 3722.27,-633.2"/>
+<text xml:space="preserve" text-anchor="middle" x="3668" y="-621.1" font-family="Helvetica,sans-Serif" font-size="9.00">SonicGatewayWrapper</text>
+<text xml:space="preserve" text-anchor="middle" x="3668" y="-610.3" font-family="Helvetica,sans-Serif" font-size="9.00">→ shield() only</text>
+<text xml:space="preserve" text-anchor="middle" x="3668" y="-599.5" font-family="Helvetica,sans-Serif" font-size="9.00">(mint&#45;optimized)</text>
+</g>
+<g id="edge43" class="edge">
+<title>SonicGatewayWrapper&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#db2777" d="M3630.89,-592.43C3583.62,-567.5 3502.07,-524.49 3452.1,-498.13"/>
+<polygon fill="#db2777" stroke="#db2777" points="3453.75,-495.05 3443.28,-493.48 3450.49,-501.24 3453.75,-495.05"/>
+<text xml:space="preserve" text-anchor="middle" x="3602.16" y="-564.3" font-family="Times,serif" font-size="7.00">shield()</text>
+</g>
+<g id="node46" class="node">
+<title>SonicFeeM</title>
+<polygon fill="#ffedd5" stroke="black" points="2216.01,-492.4 2151.99,-492.4 2151.99,-456.4 2216.01,-456.4 2216.01,-492.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2184" y="-471.7" font-family="Helvetica,sans-Serif" font-size="9.00">Sonic FeeM</text>
+</g>
+<g id="edge47" class="edge">
+<title>SonicGatewayWrapper&#45;&gt;SonicFeeM</title>
+<path fill="none" stroke="#f97316" stroke-dasharray="5,2" d="M3623.49,-592.37C3617.05,-590.2 3610.43,-588.3 3604,-587 3528.88,-571.8 2290.43,-589.9 2225,-550 2208.29,-539.81 2197.9,-520.2 2191.76,-503.64"/>
+<polygon fill="#f97316" stroke="#f97316" points="2195.11,-502.64 2188.64,-494.25 2188.47,-504.85 2195.11,-502.64"/>
+</g>
+<g id="edge42" class="edge">
+<title>PrivacyEntryRouter&#45;&gt;PrivateTokenContract</title>
+<path fill="none" stroke="#059669" d="M3409,-592.43C3409,-569.27 3409,-530.52 3409,-504"/>
+<polygon fill="#059669" stroke="#059669" points="3412.5,-504.29 3409,-494.29 3405.5,-504.29 3412.5,-504.29"/>
+</g>
+<g id="node44" class="node">
+<title>TrustedSetup</title>
+<polygon fill="#e2e8f0" stroke="black" points="2035.51,-492.4 1960.49,-492.4 1960.49,-456.4 2035.51,-456.4 2035.51,-492.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1998" y="-477.1" font-family="Helvetica,sans-Serif" font-size="9.00">Trusted setup</text>
+<text xml:space="preserve" text-anchor="middle" x="1998" y="-466.3" font-family="Helvetica,sans-Serif" font-size="9.00">outputs (.zkey)</text>
+</g>
+<g id="edge49" class="edge">
+<title>TrustedSetup&#45;&gt;ft_ags</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M2025.99,-455.94C2032.05,-452.9 2038.58,-450.15 2045,-448.4 2137.06,-423.26 2386.48,-467.42 2474,-429.4 2500.29,-417.98 2523.6,-396.39 2541.19,-376.28"/>
+<polygon fill="#64748b" stroke="#64748b" points="2543.86,-378.55 2547.63,-368.65 2538.51,-374.03 2543.86,-378.55"/>
+</g>
+<g id="edge50" class="edge">
+<title>TrustedSetup&#45;&gt;ft_lend</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M1960.37,-473.46C1724.31,-473.69 455.56,-472.88 387,-429.4 365.68,-415.88 353.08,-390.23 345.86,-368.43"/>
+<polygon fill="#64748b" stroke="#64748b" points="349.23,-367.48 343,-358.91 342.53,-369.5 349.23,-367.48"/>
+</g>
+<g id="edge51" class="edge">
+<title>TrustedSetup&#45;&gt;ft_gov</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M1960.19,-472.61C1755.49,-468.28 788.21,-446.9 763,-429.4 741.66,-414.58 731.4,-386.47 726.48,-363.98"/>
+<polygon fill="#64748b" stroke="#64748b" points="729.95,-363.49 724.65,-354.31 723.08,-364.79 729.95,-363.49"/>
+</g>
+<g id="edge52" class="edge">
+<title>TrustedSetup&#45;&gt;ft_cf</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M1960.18,-473.54C1809.8,-473.8 1259.33,-471.82 1195,-429.4 1172.54,-414.59 1159.98,-386.28 1153.22,-363.71"/>
+<polygon fill="#64748b" stroke="#64748b" points="1156.66,-363.05 1150.66,-354.32 1149.91,-364.89 1156.66,-363.05"/>
+</g>
+<g id="edge53" class="edge">
+<title>TrustedSetup&#45;&gt;ft_tge</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M1960.12,-472.41C1845.88,-469.11 1510.09,-457.14 1470,-429.4 1446.68,-413.27 1434.59,-382.37 1428.55,-359.36"/>
+<polygon fill="#64748b" stroke="#64748b" points="1431.96,-358.58 1426.26,-349.64 1425.15,-360.18 1431.96,-358.58"/>
+</g>
+<g id="edge54" class="edge">
+<title>TrustedSetup&#45;&gt;ft_defi</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M1991.73,-456.15C1985.16,-438.08 1974.51,-408.8 1965.14,-383.03"/>
+<polygon fill="#64748b" stroke="#64748b" points="1968.44,-381.87 1961.74,-373.67 1961.86,-384.27 1968.44,-381.87"/>
+</g>
+<g id="edge55" class="edge">
+<title>TrustedSetup&#45;&gt;ft_bond</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M2004.39,-456.15C2013.39,-431.89 2029.87,-387.4 2040.63,-358.37"/>
+<polygon fill="#64748b" stroke="#64748b" points="2043.86,-359.72 2044.06,-349.13 2037.3,-357.29 2043.86,-359.72"/>
+</g>
+<g id="edge56" class="edge">
+<title>TrustedSetup&#45;&gt;ft_future</title>
+<path fill="none" stroke="#64748b" stroke-dasharray="5,2" d="M2026.86,-455.92C2032.7,-453 2038.92,-450.31 2045,-448.4 2078.95,-437.75 2175.83,-451.14 2204,-429.4 2225.92,-412.49 2235.54,-381.44 2239.75,-358.61"/>
+<polygon fill="#64748b" stroke="#64748b" points="2243.16,-359.46 2241.26,-349.04 2236.25,-358.37 2243.16,-359.46"/>
+</g>
+<g id="node45" class="node">
+<title>ProvingKeyStore</title>
+<polygon fill="#e2e8f0" stroke="black" points="2134.02,-492.4 2053.98,-492.4 2053.98,-456.4 2134.02,-456.4 2134.02,-492.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2094" y="-477.1" font-family="Helvetica,sans-Serif" font-size="9.00">Artifact CDN /</text>
+<text xml:space="preserve" text-anchor="middle" x="2094" y="-466.3" font-family="Helvetica,sans-Serif" font-size="9.00">sovereign :8080</text>
+</g>
+<g id="edge58" class="edge">
+<title>ProvingKeyStore&#45;&gt;Frontend</title>
+<path fill="none" stroke="#0891b2" stroke-dasharray="5,2" d="M2087.42,-492.68C2080.01,-510.45 2066.16,-536.64 2045,-550 2008.55,-573.02 1991.09,-551.36 1948,-550 1232.46,-527.39 364.36,-488.16 127.95,-477.27"/>
+<polygon fill="#0891b2" stroke="#0891b2" points="128.18,-473.78 118.03,-476.82 127.86,-480.77 128.18,-473.78"/>
+<text xml:space="preserve" text-anchor="middle" x="2018" y="-562.2" font-family="Times,serif" font-size="14.00">mirror</text>
+</g>
+<g id="edge57" class="edge">
+<title>ProvingKeyStore&#45;&gt;ProofGenerator</title>
+<path fill="none" stroke="#0891b2" d="M2123.27,-456.01C2129.58,-452.96 2136.36,-450.2 2143,-448.4 2178.56,-438.77 2448.71,-456.18 2474,-429.4 2496.95,-405.1 2495.47,-304.61 2474,-279 2413.89,-207.29 2122.63,-190.49 2000.29,-186.58"/>
+<polygon fill="#0891b2" stroke="#0891b2" points="2000.61,-183.08 1990.5,-186.28 2000.39,-190.08 2000.61,-183.08"/>
+</g>
+<g id="edge46" class="edge">
+<title>AGSFeeMonetization&#45;&gt;SonicFeeM</title>
+<path fill="none" stroke="#f97316" d="M2295.92,-610.24C2204.01,-606.54 2018.47,-596.46 1999,-574.8 1994.01,-569.25 1993.87,-563.42 1999,-558 2010.01,-546.36 2129.44,-558.54 2143,-550 2159.56,-539.57 2169.96,-519.97 2176.14,-503.47"/>
+<polygon fill="#f97316" stroke="#f97316" points="2179.41,-504.73 2179.29,-494.14 2172.78,-502.5 2179.41,-504.73"/>
+</g>
+</g>
+</svg>
